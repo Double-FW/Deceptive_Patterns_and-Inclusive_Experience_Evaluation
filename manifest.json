@@ -2,6 +2,13 @@
   "token_estimate": "UTF-8 bytes divided by four; rough heuristic, not tokenizer measurement.",
   "files": [
     {
+      "path": ".github/workflows/huggingface-sync.yml",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 360
+    },
+    {
       "path": ".github/workflows/validate.yml",
       "purpose": "Repository verification or generation",
       "authority": "supporting",
@@ -226,6 +233,27 @@
       "approximate_tokens": 627
     },
     {
+      "path": "huggingface/SETUP.md",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 1430
+    },
+    {
+      "path": "huggingface/export-config.json",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 426
+    },
+    {
+      "path": "huggingface/requirements.txt",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 7
+    },
+    {
       "path": "prompts/README.md",
       "purpose": "Repository maintenance or overview",
       "authority": "supporting",
@@ -273,6 +301,13 @@
       "authority": "supporting",
       "when_to_load": "Load when maintaining or verifying the repository.",
       "approximate_tokens": 711
+    },
+    {
+      "path": "scripts/sync_huggingface.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 3617
     },
     {
       "path": "scripts/validate.py",
@@ -343,6 +378,13 @@
       "authority": "supporting",
       "when_to_load": "Load when maintaining or verifying the repository.",
       "approximate_tokens": 410
+    },
+    {
+      "path": "tests/test_sync_huggingface.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 1492
     },
     {
       "path": "manifest.json",
