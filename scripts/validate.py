@@ -59,6 +59,11 @@ if isinstance(patterns, list) and pattern_schema:
     pattern_ids = [p.get('id') for p in patterns]
     if len(pattern_ids) != len(set(pattern_ids)):
         errors.append('Duplicate pattern IDs')
+    catalogue = (ROOT / 'docs/Pattern_and_Practice_Catalogue.md').read_text(encoding='utf-8')
+    for row in patterns:
+        header = f"## {row.get('id')}: {row.get('title')}"
+        if sum(line == header for line in catalogue.splitlines()) != 1:
+            errors.append(f'Catalogue missing or duplicating {header}')
     for row in patterns:
         for source_id in row.get('sources', []):
             if source_id not in source_ids:
