@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "finding_id": "DPF-SYN-002",
+  "synthetic": true,
+  "task": "Decide whether to accept an offer",
+  "journey": "Offer, terms, refusal and checkout",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-002",
+    "DP-007"
+  ],
+  "classifications": [
+    "suspected_deceptive",
+    "exclusionary"
+  ],
+  "classification_rationale": "A fictional short-lived offer presents terms in a visual-only panel; urgency and unequal access require investigation.",
+  "evidence_status": "investigating",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Synthetic observation: the panel is not reachable in the fictional keyboard fixture and a timer is displayed."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "Potential effect is a hypothesis and needs real-world verification."
+  ],
+  "alternative_explanations": [
+    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+  ],
+  "disconfirming_evidence": [
+    "Synthetic counter-record: the team states an inventory hold really expires, but no independent expiry evidence is supplied."
+  ],
+  "observed_mechanism": "Synthetic observation only; mechanism and intent unverified.",
+  "affected_functional_needs": [
+    "Non-visual operation; limited time and cognitive load, if volunteered."
+  ],
+  "measures_and_sample_limitations": "No actual sample or timer verification; no real customer acceptance or misunderstanding is evidenced.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "low",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Correct access to the terms and verify the deadline before use.",
+  "verification_criteria": [
+    "Check terms and both choices across supported modes; verify the actual deadline and provide a safe recovery path."
+  ],
+  "disposition": "investigating"
+}

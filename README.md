@@ -1,2 +1,52 @@
-# Deceptive_Patterns_and-Inclusive_Experience_Evaluation
-Identifying deceptive and coercive design, including practices that disproportionately disadvantage people with particular access needs.
+---
+title: "Deceptive patterns and inclusive experience evaluation"
+version: "1.0.0-draft"
+author: "Double FW Ltd"
+date: "2026-12-04"
+language: "en-GB"
+repository: "Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation"
+artifact_type: "repository_overview"
+use_case: "accessible and ethical evaluation of deceptive and exclusionary practices"
+license: "MIT"
+status: "draft_for_owner_review"
+---
+
+# Deceptive patterns and inclusive experience evaluation
+
+A practical draft method for identifying, investigating, preventing and correcting deception, pressure, obstruction and exclusion across websites, applications, internal tools, AI interfaces, support channels and connected services. It is for design, accessibility, product, engineering, research, governance and operational teams, and agents assisting them.
+
+**First edition: draft for owner review.** This repository contains guidance and synthetic examples, not a running detector, a completed study, legal advice or evidence of a particular organisation’s conduct. The existing repository's MIT licence is retained; linked third-party sources remain subject to their own terms.
+
+## Start here
+
+1. Identify the person's real task, choices, starting point, service version, routes and decision owner. Use the [framework](docs/Framework.md) to classify what is known.
+2. Compare the whole journey, including acceptance, refusal, cancellation, correction, support and later effects. Use the [pattern and practice catalogue](docs/Pattern_and_Practice_Catalogue.md) to form a testable hypothesis; a match alone is not a finding of deception or intent.
+3. Select relevant technical and operational checks and plan research with affected people. Use [functional criteria and segmentation](docs/Functional_Performance_and_Segmentation.md), [research and measurement](docs/Research_and_Measurement.md) and [testing and automation](docs/Testing_and_Automation.md).
+4. Record observations, participant accounts, conflicting evidence, inferred mechanisms and outstanding questions separately in a [finding](templates/finding.json). Preserve the applicable IDs and full source relationships.
+5. Prioritise, assign an owner, correct the barrier and retest the actual journey. Use [remediation and governance](docs/Remediation_and_Governance.md). Release and legal decisions belong to accountable people.
+
+## Contents
+
+| Resource | Purpose |
+|---|---|
+| [Agent instructions](AGENTS.md) | Agent workflow, boundaries, escalation and evidence |
+| [Framework](docs/Framework.md) | Definitions, decision rules and evaluation process |
+| [Catalogue](docs/Pattern_and_Practice_Catalogue.md) and [pattern records](data/patterns.json) | Mechanisms, indicators, counterexamples and safer approaches |
+| [Functional criteria and segmentation](docs/Functional_Performance_and_Segmentation.md) | EAA criteria and separate voluntary research lenses |
+| [Research and measurement](docs/Research_and_Measurement.md) | Sampling, measures, questions, privacy and analysis |
+| [Testing and automation](docs/Testing_and_Automation.md) | Repeatable technical, expert, research and operational methods |
+| [Remediation and governance](docs/Remediation_and_Governance.md) | Prioritisation, owners, corrective action and retesting |
+| [Finding schema](schemas/finding.schema.json), [pattern schema](schemas/pattern.schema.json) and [templates](templates/README.md) | Structured recording and controlled values |
+| [Synthetic examples](examples/README.md) and [agent prompts](prompts/README.md) | Worked practice, counterexamples and reusable tasks |
+| [Source register](sources/Source_Register.md) and [dependencies](sources/Dependencies_and_Conflicts.md) | Sources read, limitations and unresolved decisions |
+| [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [licence](LICENSE) | Review, maintenance and rights |
+
+## Authority and evidence
+
+Distinguish a design concern, a measured barrier, a finding against an applicable requirement, a pattern hypothesis, a legal conclusion and a person's account. A difficult experience is not automatically deceptive; intent is not required to document a harmful mechanism and must not be inferred. Completion or high satisfaction cannot cancel a reproducible barrier. A technical pass cannot establish informed choice or a legal conclusion. Never trade autonomy or access for conversion or an average score.
+
+EAA Annex I Section VII criteria apply subject to the Directive's conditions and national implementation. The voluntary research lenses in this repository are not legal categories or a substitute for an applicability decision. Use only consented, proportionate research and do not infer disability from behaviour or assistive technology. Keep participant-level data outside this public repository.
+
+## Agent handover
+
+An agent should start with [AGENTS.md](AGENTS.md), the task and host constraints. It may identify candidate mechanisms and propose tests; it must state what was observed, inferred, unknown and not tested. Human owners decide applicability, legal characterisation, prioritisation and release. Use the actual host's permissions and approved channels.

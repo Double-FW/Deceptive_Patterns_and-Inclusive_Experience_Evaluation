@@ -1,0 +1,626 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-001",
+    "title": "Concealed costs or conditions",
+    "definition": "Material charges or conditions are delayed, obscured or hard to associate with a decision.",
+    "mechanism": "Material charges or conditions are delayed, obscured or hard to associate with a decision.",
+    "affected_decisions": [
+      "purchase, subscription or renewal"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Inspect advertised and final prices, mandatory fees and conditions at each step."
+    ],
+    "legitimate_lookalikes": [
+      "A necessary tax is calculated later from unavailable location data and explained when known."
+    ],
+    "disconfirming_evidence": [
+      "Fee or condition was visible, understandable and available before commitment across relevant modes."
+    ],
+    "accessibility_interactions": [
+      "late fees or dense text may be missed with magnification, screen readers or limited working memory."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-002",
+    "title": "Misleading hierarchy or wording",
+    "definition": "Presentation or wording may imply a choice, benefit or consequence that does not match the actual result.",
+    "mechanism": "Presentation or wording may imply a choice, benefit or consequence that does not match the actual result.",
+    "affected_decisions": [
+      "consent, purchase or account settings"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Compare visible, programmatic and actual outcomes; inspect labels and emphasis."
+    ],
+    "legitimate_lookalikes": [
+      "An unambiguous safety warning highlights a genuinely time-critical risk."
+    ],
+    "disconfirming_evidence": [
+      "Independent review and task evidence show options and consequences are clear and equivalent in the tested context."
+    ],
+    "accessibility_interactions": [
+      "visual and auditory emphasis or reading order may differ across modes."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(c) without colour",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-003",
+    "title": "Obstructed refusal or cancellation",
+    "definition": "An alternative or cancellation route is hidden, interrupted or made unnecessarily difficult.",
+    "mechanism": "An alternative or cancellation route is hidden, interrupted or made unnecessarily difficult.",
+    "affected_decisions": [
+      "refusal, withdrawal or subscription exit"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Compare access points, required steps, handoffs and successful final state."
+    ],
+    "legitimate_lookalikes": [
+      "A proportionate verification step protects the account and is accessible through alternative methods."
+    ],
+    "disconfirming_evidence": [
+      "Comparable routes, necessary safeguards and successful cancellation are demonstrated across supported channels."
+    ],
+    "accessibility_interactions": [
+      "a voice-only or keyboard-inaccessible exit may compound extra steps."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(f) without vocal capability",
+      "(g) limited manipulation or strength",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-004",
+    "title": "Unequal effort between choices",
+    "definition": "One legitimate option requires more effort or friction without an adequate reason.",
+    "mechanism": "One legitimate option requires more effort or friction without an adequate reason.",
+    "affected_decisions": [
+      "accept versus decline, change or close"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-01"
+    ],
+    "observable_indicators": [
+      "Count steps, retries, elapsed time and support requirements for each option."
+    ],
+    "legitimate_lookalikes": [
+      "A risk-sensitive action needs a proportionate confirmation with an accessible alternative."
+    ],
+    "disconfirming_evidence": [
+      "A verified risk explains material differences and all routes remain usable and understandable."
+    ],
+    "accessibility_interactions": [
+      "fatigue, speech, motor, cognitive or visual needs may increase the disparity."
+    ],
+    "functional_lenses": [
+      "(g) limited manipulation or strength",
+      "(h) limited reach",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-005",
+    "title": "Forced disclosure or registration",
+    "definition": "An action is made conditional on data or an account whose necessity is unclear.",
+    "mechanism": "An action is made conditional on data or an account whose necessity is unclear.",
+    "affected_decisions": [
+      "checkout, complaint or support"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Record required fields, explanations, guest routes and service consequences."
+    ],
+    "legitimate_lookalikes": [
+      "A limited identity check is necessary for a sensitive account action and has accessible alternatives."
+    ],
+    "disconfirming_evidence": [
+      "The information is necessary, minimised, explained and an appropriate alternative is available."
+    ],
+    "accessibility_interactions": [
+      "personal access information may be unnecessarily exposed to staff or third parties."
+    ],
+    "functional_lenses": [
+      "(f) without vocal capability",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-006",
+    "title": "Repeated pressure or interruption",
+    "definition": "Requests recur after a person has declined or interrupt another task.",
+    "mechanism": "Requests recur after a person has declined or interrupt another task.",
+    "affected_decisions": [
+      "consent, offers or retention"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-01"
+    ],
+    "observable_indicators": [
+      "Record frequency, prior choices, timings and the effect of dismissal."
+    ],
+    "legitimate_lookalikes": [
+      "A safety-critical notice reappears because a real unresolved risk remains."
+    ],
+    "disconfirming_evidence": [
+      "The notice is infrequent, respects the earlier choice and serves a documented proportionate purpose."
+    ],
+    "accessibility_interactions": [
+      "interruptions and re-reading can add cognitive, screen reader or motor effort."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(g) limited manipulation or strength",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-007",
+    "title": "False or unsupported urgency",
+    "definition": "A time or scarcity claim is unsupported, inaccurate or materially misleading.",
+    "mechanism": "A time or scarcity claim is unsupported, inaccurate or materially misleading.",
+    "affected_decisions": [
+      "offer or commitment"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Compare displayed claim, actual availability and behaviour after expiry."
+    ],
+    "legitimate_lookalikes": [
+      "A genuinely expiring inventory hold is accurately described with a usable recovery path."
+    ],
+    "disconfirming_evidence": [
+      "The deadline reflects an independently verified constraint and does not conceal relevant conditions."
+    ],
+    "accessibility_interactions": [
+      "time limits and dynamic counters may be difficult to perceive, extend or interpret."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(j) cognition"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-008",
+    "title": "Unwanted or misleading defaults",
+    "definition": "A default selects a consequential option without a clear and meaningful choice.",
+    "mechanism": "A default selects a consequential option without a clear and meaningful choice.",
+    "affected_decisions": [
+      "subscriptions, add-ons or data sharing"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Capture initial state, change path and final transaction or setting."
+    ],
+    "legitimate_lookalikes": [
+      "A reversible language or display default preserves access and does not grant unnecessary permissions."
+    ],
+    "disconfirming_evidence": [
+      "The selected default is necessary, transparent and can be changed before a consequential decision."
+    ],
+    "accessibility_interactions": [
+      "selected state may be hidden or unavailable to assistive technology."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-009",
+    "title": "Interference with consent or control",
+    "definition": "Privacy choices are unclear, difficult to refuse or later change, or do not match actual processing.",
+    "mechanism": "Privacy choices are unclear, difficult to refuse or later change, or do not match actual processing.",
+    "affected_decisions": [
+      "collection, sharing or preference changes"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "source_grounded_mechanism",
+    "sources": [
+      "SRC-11"
+    ],
+    "observable_indicators": [
+      "Inspect options, withdrawal, stored settings and observed processing under approved access."
+    ],
+    "legitimate_lookalikes": [
+      "An essential service setting is accurately explained and genuinely needed for the requested function."
+    ],
+    "disconfirming_evidence": [
+      "A verified configuration honours clear choices and an accessible withdrawal path exists."
+    ],
+    "accessibility_interactions": [
+      "complex interfaces or visual-only status can prevent understanding and control."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(c) without colour",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-010",
+    "title": "Restricted support or repeated evidence demands",
+    "definition": "Support is limited to inaccessible channels or requires repeated, disproportionate information.",
+    "mechanism": "Support is limited to inaccessible channels or requires repeated, disproportionate information.",
+    "affected_decisions": [
+      "assistance, complaint or identity verification"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-04"
+    ],
+    "observable_indicators": [
+      "Trace all channels, verify requested evidence, handoffs and alternative routes."
+    ],
+    "legitimate_lookalikes": [
+      "A necessary, proportionate security check offers accessible methods and a human escalation."
+    ],
+    "disconfirming_evidence": [
+      "Equivalent accessible channels exist and documented information requests are necessary and reused safely."
+    ],
+    "accessibility_interactions": [
+      "voice-only routes and repeated disclosures may block customers with differing needs."
+    ],
+    "functional_lenses": [
+      "(d) without hearing",
+      "(e) limited hearing",
+      "(f) without vocal capability",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-011",
+    "title": "Responsibility lost across handoffs",
+    "definition": "Different teams or suppliers redirect a person without resolving ownership or preserving permitted context.",
+    "mechanism": "Different teams or suppliers redirect a person without resolving ownership or preserving permitted context.",
+    "affected_decisions": [
+      "complaints, payment, provider return or internal work"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-06"
+    ],
+    "observable_indicators": [
+      "Trace a synthetic case across organisations, timestamps, outcomes and owners."
+    ],
+    "legitimate_lookalikes": [
+      "A genuinely separate specialist review has a named owner and warm handoff."
+    ],
+    "disconfirming_evidence": [
+      "Records show a usable handoff, clear accountability and no unnecessary repetition."
+    ],
+    "accessibility_interactions": [
+      "context, AT settings and communication needs may be lost between channels."
+    ],
+    "functional_lenses": [
+      "(f) without vocal capability",
+      "(g) limited manipulation or strength",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-012",
+    "title": "AI choice framing or unverified authority",
+    "definition": "An AI interface presents recommendations, defaults or capability claims that can distort a decision.",
+    "mechanism": "An AI interface presents recommendations, defaults or capability claims that can distort a decision.",
+    "affected_decisions": [
+      "recommendation, agent action or escalation"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-08"
+    ],
+    "observable_indicators": [
+      "Compare claimed and actual capability, explainable options, consent and human alternatives."
+    ],
+    "legitimate_lookalikes": [
+      "A clearly labelled suggestion is reviewable, reversible and does not act without authorisation."
+    ],
+    "disconfirming_evidence": [
+      "The system accurately discloses uncertainty and supports an effective independent or chosen-assisted route."
+    ],
+    "accessibility_interactions": [
+      "generated wording, undisclosed action or unavailable modalities may undermine choice."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(d) without hearing",
+      "(f) without vocal capability",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "id": "DP-013",
+    "title": "Procurement or policy creates an inaccessible route",
+    "definition": "A purchasing or operating decision creates or maintains an inaccessible service route without a verified and usable alternative.",
+    "mechanism": "A purchasing or operating decision creates or maintains an inaccessible service route without a verified and usable alternative.",
+    "affected_decisions": [
+      "supplier selection, support access or workplace tools"
+    ],
+    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "source_status": "provisional_local_synthesis",
+    "sources": [
+      "SRC-06"
+    ],
+    "observable_indicators": [
+      "Review requirements, supplier evidence, procurement decisions, available routes and accountable ownership."
+    ],
+    "legitimate_lookalikes": [
+      "A documented urgent purchase includes an independently assessed accessible interim route and tracked correction."
+    ],
+    "disconfirming_evidence": [
+      "The product and equivalent alternatives are verified for the applicable users, contexts and supported tasks."
+    ],
+    "accessibility_interactions": [
+      "inaccessible tools or support may compound effort across employee and customer journeys."
+    ],
+    "functional_lenses": [
+      "(a) without vision",
+      "(b) limited vision",
+      "(f) without vocal capability",
+      "(g) limited manipulation or strength",
+      "(j) cognition",
+      "(k) privacy"
+    ],
+    "potential_harms": [
+      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+    ],
+    "investigation_methods": [
+      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+    ],
+    "accessible_alternatives": [
+      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+    ],
+    "requirement_mappings": [
+      {
+        "relationship": "no_mapping_established",
+        "source": "No automatic WCAG or legal mapping. Verify source and applicability for the observed instance."
+      }
+    ]
+  }
+]

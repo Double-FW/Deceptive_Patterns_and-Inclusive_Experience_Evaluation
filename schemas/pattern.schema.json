@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:double-fw:deceptive-patterns:schema:pattern:1.0.0",
+  "title": "Deceptive practice pattern record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "definition",
+    "mechanism",
+    "affected_decisions",
+    "scope",
+    "source_status",
+    "sources",
+    "observable_indicators",
+    "legitimate_lookalikes",
+    "disconfirming_evidence",
+    "accessibility_interactions",
+    "functional_lenses",
+    "potential_harms",
+    "investigation_methods",
+    "accessible_alternatives",
+    "requirement_mappings"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^DP-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mechanism": {
+      "type": "string",
+      "minLength": 1
+    },
+    "affected_decisions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "scope": {
+      "type": "string"
+    },
+    "source_status": {
+      "enum": [
+        "source_grounded_mechanism",
+        "provisional_local_synthesis"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "observable_indicators": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "legitimate_lookalikes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disconfirming_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "accessibility_interactions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "functional_lenses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "potential_harms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "investigation_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "accessible_alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requirement_mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relationship",
+          "source"
+        ],
+        "properties": {
+          "relationship": {
+            "enum": [
+              "direct_requirement",
+              "supporting_evidence",
+              "related_consideration",
+              "no_mapping_established"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}
