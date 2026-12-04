@@ -23,4 +23,6 @@ These fictional scenarios and evidence records illustrate how to use the schemas
 | Internal work | [Repeated handoffs](internal-handoffs.json) | Repeated barriers and effort can accumulate across systems. |
 | Counterexample | [Legitimate safeguard](legitimate-safeguard.json) | A documented safeguard and usable alternative do not by themselves prove deceptive design. |
 
+Additional fictional examples cover [supported](supported-mechanism.json), [disconfirmed](disconfirmed-hypothesis.json), [verified closure](closed-verified.json) and [usability](usability-observation.json) records. The closure example also illustrates an accessibility failure. None represents an actual assessment.
+
 Each example contains synthetic evidence references, observations, alternatives, uncertainty, ownership and retesting criteria. Real application requires a real host, appropriate consent and verified evidence.

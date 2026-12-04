@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.1.0",
+  "finding_id": "DPF-SYN-009",
+  "synthetic": true,
+  "task": "Find the next step in a support journey",
+  "journey": "Fictional support landing page and task navigation",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [],
+  "classifications": [
+    "usability"
+  ],
+  "classification_rationale": "A fictional observation found unclear task wording; no deception or unequal effect was established.",
+  "evidence_status": "supported",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Fictional observation: the label for a support action was misunderstood in a constructed review."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "The fictional wording presents a usability concern; deception and unequal effect are not established."
+  ],
+  "alternative_explanations": [
+    "Task familiarity or other context may also affect interpretation."
+  ],
+  "disconfirming_evidence": [
+    "The fictional label may be clear in another task context; this has not been investigated."
+  ],
+  "observed_mechanism": null,
+  "affected_functional_needs": [
+    "Voice-free operation; needs selected voluntarily in a real study."
+  ],
+  "measures_and_sample_limitations": "No actual participants; frequency, successful completion and delayed account state are unknown.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Review clearer task-specific wording.",
+  "verification_criteria": [
+    "In a future real project, assess comprehension using an authorised method."
+  ],
+  "disposition": "investigating",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic record illustration only."
+  ],
+  "source_revisions": []
+}

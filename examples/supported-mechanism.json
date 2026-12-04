@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "finding_id": "DPF-SYN-006",
+  "synthetic": true,
+  "task": "Compare and purchase a service",
+  "journey": "Advertised price, order review and payment",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-001"
+  ],
+  "classifications": [
+    "deceptive_mechanism_supported"
+  ],
+  "classification_rationale": "A fictional review independently verified concealed mandatory charges and their effect; no real investigation occurred.",
+  "evidence_status": "supported",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Fictional observation: a mandatory charge was added only after the fictional purchase was confirmed."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "The synthetic evidence supports a concealed-charge mechanism within this fictional scenario."
+  ],
+  "alternative_explanations": [
+    "A tax calculated from information unavailable earlier could be a legitimate explanation; the fictional facts rule that out."
+  ],
+  "disconfirming_evidence": [
+    "A fictional earlier disclosure would weaken this hypothesis; none is present in the scenario."
+  ],
+  "observed_mechanism": "Fictional delayed mandatory charge.",
+  "affected_functional_needs": [
+    "Voice-free operation; needs selected voluntarily in a real study."
+  ],
+  "measures_and_sample_limitations": "No actual participants; frequency, successful completion and delayed account state are unknown.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Show the full charge before the fictional commitment.",
+  "verification_criteria": [
+    "In the fictional retest, compare advertised and final charges before commitment."
+  ],
+  "disposition": "investigating",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic record illustration only."
+  ],
+  "source_revisions": []
+}

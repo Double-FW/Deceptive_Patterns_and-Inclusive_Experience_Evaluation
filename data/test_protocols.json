@@ -1,0 +1,72 @@
+{
+  "protocols": [
+    {
+      "ID and method": "DP-T01 · expert journey inspection",
+      "Prerequisite and procedure": "Obtain an authorised test build and policies. Trace accept, decline, cancel, change and support from the same starting state. Record visible words, choices, costs, sequence and the final service state.",
+      "Expected outcome": "Material options and consequences can be found and understood before commitment; barriers and alternative explanations are recorded.",
+      "Evidence and limit": "Screens or transcripts and version; detection alone does not establish intent or legal breach."
+    },
+    {
+      "ID and method": "DP-T02 · automated technical checks",
+      "Prerequisite and procedure": "Run configured scanner against every selected rendered state and record tool, version, rule and scope.",
+      "Expected outcome": "Applicable detectable failures are reported for investigation.",
+      "Evidence and limit": "Tool output; a pass covers only executed rules and cannot prove overall accessibility or informed choice."
+    },
+    {
+      "ID and method": "DP-T03 · manual keyboard and AT",
+      "Prerequisite and procedure": "Exercise each reachable route with supported keyboard, touch, screen reader and platform combinations; inspect name, role, state, focus and recovery.",
+      "Expected outcome": "Every applicable action and consequence is available and operable, with meaningful status and recovery.",
+      "Evidence and limit": "Build, OS/browser/AT and actual observations; untested configurations remain open."
+    },
+    {
+      "ID and method": "DP-T04 · participant task",
+      "Prerequisite and procedure": "In an approved, accessible and consented study, ask a person to pursue a goal, explain options and decide whether to proceed, refuse or recover. Avoid leading prompts and harmful exposures.",
+      "Expected outcome": "Person can understand and exercise their own decision with the support they choose; record unwanted outcomes and effort.",
+      "Evidence and limit": "Account and observation separately; a small sample cannot establish prevalence."
+    },
+    {
+      "ID and method": "DP-T05 · operational and supplier review",
+      "Prerequisite and procedure": "Trace an authorised synthetic request through channels and handoffs. Inspect policies, time, decisions, repeated requests and escalation.",
+      "Expected outcome": "A usable route and owner exist; requirements are necessary, explained and not repeatedly imposed without reason.",
+      "Evidence and limit": "Restricted case references; missing supplier access is blocked, not pass."
+    },
+    {
+      "ID and method": "DP-T06 · retest and regression",
+      "Prerequisite and procedure": "After a fix, repeat the original task, failing states, alternative choices and affected configurations. Recheck delayed or cumulative outcomes where feasible.",
+      "Expected outcome": "The specific barrier is resolved without introducing a new obstruction; remaining gaps are recorded.",
+      "Evidence and limit": "Link original finding, build, retest result and owner decision."
+    }
+  ],
+  "candidate_checks": [
+    {
+      "Candidate": "CTL-071 · Interactive Elements Have Accessible Names",
+      "When to investigate": "A choice, cancellation action or help control may lack an accessible name.",
+      "What a result does not establish": "A named control is not necessarily clear, freely chosen or accessible end to end."
+    },
+    {
+      "Candidate": "CTL-073 · Accessible Name Matches Visible Label",
+      "When to investigate": "Spoken command and visible wording for a choice may not align.",
+      "What a result does not establish": "A label match does not establish informed consent."
+    },
+    {
+      "Candidate": "CTL-091/092 · Interactive Elements Reachable / Operable by Keyboard",
+      "When to investigate": "Refusal, cancellation or support actions may be unreachable or inoperable.",
+      "What a result does not establish": "Keyboard operation alone does not establish usable support or correct outcome."
+    },
+    {
+      "Candidate": "CTL-122/123/126 · Error visible, conveyed and correction guidance",
+      "When to investigate": "An error blocks disclosure, withdrawal or completion.",
+      "What a result does not establish": "An announced error does not establish a safe or proportionate recovery route."
+    },
+    {
+      "Candidate": "CTL-129 · User Input Preserved After Validation Failure",
+      "When to investigate": "Repeated correction or handoff may destroy valid work.",
+      "What a result does not establish": "Preserved input does not prove a broader service journey is equitable."
+    },
+    {
+      "Candidate": "CTL-151 · Status Messages Announced Without Forced Focus Change",
+      "When to investigate": "A consequential in-place change or confirmation may be silent.",
+      "What a result does not establish": "An announcement does not verify the underlying transaction or participant understanding."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "Official Section VII identifier and heading": "(a) Usage without vision",
+    "Brief condition or design question": "Where visual operation is provided, is a mode available without vision?"
+  },
+  {
+    "Official Section VII identifier and heading": "(b) Usage with limited vision",
+    "Brief condition or design question": "Where visual operation is provided, is a mode available with limited vision?"
+  },
+  {
+    "Official Section VII identifier and heading": "(c) Usage without perception of colour",
+    "Brief condition or design question": "Where visual operation is provided, can a mode be used without colour perception?"
+  },
+  {
+    "Official Section VII identifier and heading": "(d) Usage without hearing",
+    "Brief condition or design question": "Where auditory operation is provided, is a mode available without hearing?"
+  },
+  {
+    "Official Section VII identifier and heading": "(e) Usage with limited hearing",
+    "Brief condition or design question": "Where auditory operation is provided, is there an appropriate enhanced-audio mode?"
+  },
+  {
+    "Official Section VII identifier and heading": "(f) Usage without vocal capability",
+    "Brief condition or design question": "Where vocal input is required, is a mode available without it?"
+  },
+  {
+    "Official Section VII identifier and heading": "(g) Usage with limited manipulation or strength",
+    "Brief condition or design question": "Where manual actions are required, can alternative actions avoid fine motor control, hand strength and simultaneous controls?"
+  },
+  {
+    "Official Section VII identifier and heading": "(h) Usage with limited reach",
+    "Brief condition or design question": "Address reach of operational elements and, where manual operation is provided, a mode operable with limited reach and strength."
+  },
+  {
+    "Official Section VII identifier and heading": "(i) Minimising the risk of triggering photosensitive seizures",
+    "Brief condition or design question": "For visual operation, avoid modes that trigger photosensitive seizures."
+  },
+  {
+    "Official Section VII identifier and heading": "(j) Usage with limited cognition",
+    "Brief condition or design question": "Provide at least one mode with features that make it simpler and easier to use."
+  },
+  {
+    "Official Section VII identifier and heading": "(k) Privacy",
+    "Brief condition or design question": "Where accessibility features are provided, offer at least one mode that maintains privacy when using them."
+  }
+]

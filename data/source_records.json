@@ -1,0 +1,68 @@
+[
+  {
+    "ID": "SRC-01",
+    "Source and inspected location": "[Fair Trade: Section 29](https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/0cb6e93e00d86020d89544a0a50be64ea94af9ad/Section%2029%3A%20Dark%20Patterns%20and%20Inclusive%20Experience%20Review.md)",
+    "Version or revision": "`0cb6e93e00d86020d89544a0a50be64ea94af9ad`; MIT",
+    "Contribution and limits": "Retail examples and customer autonomy. It does not independently establish the general taxonomy."
+  },
+  {
+    "ID": "SRC-02",
+    "Source and inspected location": "[Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md)",
+    "Version or revision": "Version 1.0; `b3b3b89ba85d191b66158d8220a4dfad76b5a67d`; MIT",
+    "Contribution and limits": "Canonical organisational IDSO-01–20 outcomes. IDs are not statutory EAA clauses."
+  },
+  {
+    "ID": "SRC-03",
+    "Source and inspected location": "[QA assurance model](https://github.com/Double-FW/QA_Accessibility_Testing/blob/4c4022c9498927ccd922de2d0c675f1d766568a5/Accessibility_Assurance_Framework_and_Execution_Model.md) and [canonical test library](https://github.com/Double-FW/QA_Accessibility_Testing/blob/4c4022c9498927ccd922de2d0c675f1d766568a5/Canonical%20Test%20Library.md)",
+    "Version or revision": "`4c4022c9498927ccd922de2d0c675f1d766568a5`; MIT; library 1.1",
+    "Contribution and limits": "Layered checks, evidence and CTL boundaries. Exact WCAG claims require its relationship register and scoped assessment."
+  },
+  {
+    "ID": "SRC-04",
+    "Source and inspected location": "[Data ethics](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/dabdb081d8fcc80a1939b1c6f3f74e145e09bf75/Ethical%20and%20Inclusive%20Use%20of%20Data%20Relating%20to%20Disabled%20People.md) and [Nothing About Us Without Us](https://github.com/Double-FW/Data_Ethics_and_Disability/blob/dabdb081d8fcc80a1939b1c6f3f74e145e09bf75/Nothing_About_Us_Without_Us.md)",
+    "Version or revision": "`dabdb081d8fcc80a1939b1c6f3f74e145e09bf75`; MIT",
+    "Contribution and limits": "Participation, data minimisation and avoiding disability profiling. Does not establish a specific processing basis."
+  },
+  {
+    "ID": "SRC-05",
+    "Source and inspected location": "[Functional profiles and customer reach](https://github.com/Double-FW/QA_Accessibility_Testing/blob/4c4022c9498927ccd922de2d0c675f1d766568a5/Persona_Led_Reporting/Functional_Profiles_and_Customer_Reach.md)",
+    "Version or revision": "`4c4022c9498927ccd922de2d0c675f1d766568a5`; MIT",
+    "Contribution and limits": "Functional lenses, not inferred diagnoses or automatic legal classifications."
+  },
+  {
+    "ID": "SRC-06",
+    "Source and inspected location": "[Comparative evaluation evidence map](https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems/blob/161eb300d679e0417dab06d2f335351038220fc1/QA_and_Comparative_Evaluation_Evidence_Map.md)",
+    "Version or revision": "Version 1.2.0; `161eb300d679e0417dab06d2f335351038220fc1`; MIT",
+    "Contribution and limits": "Task, work burden and QA evidence integration; estimates require project-specific evidence."
+  },
+  {
+    "ID": "SRC-07",
+    "Source and inspected location": "[Satisfactory customer outcomes](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/c2b47ece368d74dec5188777308d93c4bbd921c4/Satisfactory_Customer_Experience_Outcomes.md)",
+    "Version or revision": "Version 2.0.0 draft; `c2b47ece368d74dec5188777308d93c4bbd921c4`; MIT",
+    "Contribution and limits": "Choice, dignity and measured experience; proposed, not a fifth WCAG principle."
+  },
+  {
+    "ID": "SRC-08",
+    "Source and inspected location": "[Terminology: foundations](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/glossary/foundations.md) and [agent governance](https://github.com/Double-FW/Terminology-and-Principles/blob/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b/AGENTS.md)",
+    "Version or revision": "`d5a7dfc1f12858855e5ddd8edd4f89681f76b73b`; MIT",
+    "Contribution and limits": "Terminology and provenance boundaries. Most glossary wording is proposed; principle registry is in review."
+  },
+  {
+    "ID": "SRC-09",
+    "Source and inspected location": "[Research and measurement](https://github.com/Double-FW/Accessibility_Demographics/blob/983a6d7d47fa58e54c03d63092da9ecc42675896/guides/research-and-measurement.md)",
+    "Version or revision": "Version 0.1.0, exploratory; `983a6d7d47fa58e54c03d63092da9ecc42675896`; MIT",
+    "Contribution and limits": "Sampling, overlapping needs and privacy limitations; not population estimates."
+  },
+  {
+    "ID": "SRC-10",
+    "Source and inspected location": "[Directive (EU) 2019/882](https://eur-lex.europa.eu/eli/dir/2019/882/oj); [official publication PDF](https://accessibilite-produits-services.public.lu/dam-assets/lgislation/celex-32019l0882-en-txt-1.pdf#page=36)",
+    "Version or revision": "Original 2019 text; Annex I VII, pp. 36–37; official source",
+    "Contribution and limits": "Exact criterion labels and application conditions. EUR-Lex blocked automated access; the official publication PDF was read. Recheck current national law and consolidated text; no automatic legal conclusion."
+  },
+  {
+    "ID": "SRC-11",
+    "Source and inspected location": "[FTC staff report, Bringing Dark Patterns to Light](https://www.ftc.gov/reports/bringing-dark-patterns-light) and [report PDF](https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf)",
+    "Version or revision": "September 2022; US agency staff report",
+    "Contribution and limits": "Supports recognised mechanisms including misleading representations, hidden costs, cancellation obstacles and data sharing. US jurisdiction and source-specific case claims do not determine other jurisdictions. External rights not relicensed."
+  }
+]

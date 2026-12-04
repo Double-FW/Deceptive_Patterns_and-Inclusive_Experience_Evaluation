@@ -31,8 +31,9 @@ A practical draft method for identifying, investigating, preventing and correcti
 |---|---|
 | [Agent instructions](AGENTS.md) | Agent workflow, boundaries, escalation and evidence |
 | [Framework](docs/Framework.md) | Definitions, decision rules and evaluation process |
-| [Catalogue](docs/Pattern_and_Practice_Catalogue.md) and [pattern records](data/patterns.json) | Mechanisms, indicators, counterexamples and safer approaches |
+| [Catalogue](docs/Pattern_and_Practice_Catalogue.md), [pattern records](data/patterns.json) and [Cosmos pattern map](docs/Cosmos_Pattern_Risks_Alternatives_and_Checks.md) | Mechanisms, safer alternatives and component checks |
 | [Functional criteria and segmentation](docs/Functional_Performance_and_Segmentation.md) | EAA criteria and separate voluntary research lenses |
+| [EAA integration scope](docs/EAA_Annex_I_Integration_Scope.md) | Questions for MCP, RAG and prompt deployments; legal applicability remains a decision |
 | [Research and measurement](docs/Research_and_Measurement.md) | Sampling, measures, questions, privacy and analysis |
 | [Testing and automation](docs/Testing_and_Automation.md) | Repeatable technical, expert, research and operational methods |
 | [Remediation and governance](docs/Remediation_and_Governance.md) | Prioritisation, owners, corrective action and retesting |
@@ -50,3 +51,7 @@ EAA Annex I Section VII criteria apply subject to the Directive's conditions and
 ## Agent handover
 
 An agent should start with [AGENTS.md](AGENTS.md), the task and host constraints. It may identify candidate mechanisms and propose tests; it must state what was observed, inferred, unknown and not tested. Human owners decide applicability, legal characterisation, prioritisation and release. Use the actual host's permissions and approved channels.
+
+## Agent discovery
+
+Use the [generated manifest](manifest.json) to find files and estimate their size. Start with the task routes in [AGENTS.md](AGENTS.md). Estimates are rough and do not prove a particular model’s token use.

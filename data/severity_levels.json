@@ -1,0 +1,27 @@
+[
+  {
+    "Severity": "Critical",
+    "Working meaning": "Serious immediate or irreversible harm, unsafe payment or essential task blocked without a viable route in the stated scope.",
+    "Action": "Stop the harmful activity where authorised; escalate to the accountable owner promptly."
+  },
+  {
+    "Severity": "High",
+    "Working meaning": "Material loss of choice, privacy or access, substantial recurring burden or a blocked important journey.",
+    "Action": "Assign a named owner, timely correction and accessible interim support."
+  },
+  {
+    "Severity": "Medium",
+    "Working meaning": "Significant avoidable friction or ambiguity with a viable alternative, without evidence of the higher impacts.",
+    "Action": "Plan corrective action and verify affected routes."
+  },
+  {
+    "Severity": "Low",
+    "Working meaning": "Limited impact in the stated scope with no identified material exclusion.",
+    "Action": "Fix proportionately and monitor."
+  },
+  {
+    "Severity": "Unknown",
+    "Working meaning": "Evidence is insufficient for a responsible judgement.",
+    "Action": "Investigate and assign an owner; do not downgrade by default."
+  }
+]

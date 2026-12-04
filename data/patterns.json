@@ -1,14 +1,13 @@
 [
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-001",
     "title": "Concealed costs or conditions",
     "definition": "Material charges or conditions are delayed, obscured or hard to associate with a decision.",
-    "mechanism": "Material charges or conditions are delayed, obscured or hard to associate with a decision.",
     "affected_decisions": [
       "purchase, subscription or renewal"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate purchase, subscription or renewal in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -47,15 +46,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-002",
     "title": "Misleading hierarchy or wording",
     "definition": "Presentation or wording may imply a choice, benefit or consequence that does not match the actual result.",
-    "mechanism": "Presentation or wording may imply a choice, benefit or consequence that does not match the actual result.",
     "affected_decisions": [
       "consent, purchase or account settings"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate consent, purchase or account settings in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -95,15 +93,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-003",
     "title": "Obstructed refusal or cancellation",
     "definition": "An alternative or cancellation route is hidden, interrupted or made unnecessarily difficult.",
-    "mechanism": "An alternative or cancellation route is hidden, interrupted or made unnecessarily difficult.",
     "affected_decisions": [
       "refusal, withdrawal or subscription exit"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate refusal, withdrawal or subscription exit in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -143,15 +140,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-004",
     "title": "Unequal effort between choices",
     "definition": "One legitimate option requires more effort or friction without an adequate reason.",
-    "mechanism": "One legitimate option requires more effort or friction without an adequate reason.",
     "affected_decisions": [
       "accept versus decline, change or close"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate accept versus decline, change or close in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-01"
@@ -190,15 +186,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-005",
     "title": "Forced disclosure or registration",
     "definition": "An action is made conditional on data or an account whose necessity is unclear.",
-    "mechanism": "An action is made conditional on data or an account whose necessity is unclear.",
     "affected_decisions": [
       "checkout, complaint or support"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate checkout, complaint or support in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -237,15 +232,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-006",
     "title": "Repeated pressure or interruption",
     "definition": "Requests recur after a person has declined or interrupt another task.",
-    "mechanism": "Requests recur after a person has declined or interrupt another task.",
     "affected_decisions": [
       "consent, offers or retention"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate consent, offers or retention in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-01"
@@ -284,15 +278,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-007",
     "title": "False or unsupported urgency",
     "definition": "A time or scarcity claim is unsupported, inaccurate or materially misleading.",
-    "mechanism": "A time or scarcity claim is unsupported, inaccurate or materially misleading.",
     "affected_decisions": [
       "offer or commitment"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate offer or commitment in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -331,15 +324,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-008",
     "title": "Unwanted or misleading defaults",
     "definition": "A default selects a consequential option without a clear and meaningful choice.",
-    "mechanism": "A default selects a consequential option without a clear and meaningful choice.",
     "affected_decisions": [
       "subscriptions, add-ons or data sharing"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate subscriptions, add-ons or data sharing in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -379,15 +371,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-009",
     "title": "Interference with consent or control",
     "definition": "Privacy choices are unclear, difficult to refuse or later change, or do not match actual processing.",
-    "mechanism": "Privacy choices are unclear, difficult to refuse or later change, or do not match actual processing.",
     "affected_decisions": [
       "collection, sharing or preference changes"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate collection, sharing or preference changes in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "source_grounded_mechanism",
     "sources": [
       "SRC-11"
@@ -427,15 +418,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-010",
     "title": "Restricted support or repeated evidence demands",
     "definition": "Support is limited to inaccessible channels or requires repeated, disproportionate information.",
-    "mechanism": "Support is limited to inaccessible channels or requires repeated, disproportionate information.",
     "affected_decisions": [
       "assistance, complaint or identity verification"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate assistance, complaint or identity verification in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-04"
@@ -476,15 +466,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-011",
     "title": "Responsibility lost across handoffs",
     "definition": "Different teams or suppliers redirect a person without resolving ownership or preserving permitted context.",
-    "mechanism": "Different teams or suppliers redirect a person without resolving ownership or preserving permitted context.",
     "affected_decisions": [
       "complaints, payment, provider return or internal work"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate complaints, payment, provider return or internal work in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-06"
@@ -524,15 +513,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-012",
     "title": "AI choice framing or unverified authority",
     "definition": "An AI interface presents recommendations, defaults or capability claims that can distort a decision.",
-    "mechanism": "An AI interface presents recommendations, defaults or capability claims that can distort a decision.",
     "affected_decisions": [
       "recommendation, agent action or escalation"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate recommendation, agent action or escalation in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-08"
@@ -574,15 +562,14 @@
     ]
   },
   {
-    "schema_version": "1.0.0",
+    "schema_version": "1.1.0",
     "id": "DP-013",
     "title": "Procurement or policy creates an inaccessible route",
     "definition": "A purchasing or operating decision creates or maintains an inaccessible service route without a verified and usable alternative.",
-    "mechanism": "A purchasing or operating decision creates or maintains an inaccessible service route without a verified and usable alternative.",
     "affected_decisions": [
       "supplier selection, support access or workplace tools"
     ],
-    "scope": "Potential interface or organisational practice; applicability depends on the observed task and context.",
+    "scope": "Investigate supplier selection, support access or workplace tools in the observed interface or organisational practice; confirm applicability in context.",
     "source_status": "provisional_local_synthesis",
     "sources": [
       "SRC-06"

@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "finding_id": "DPF-TEMPLATE",
-  "synthetic": true,
-  "task": "Describe the person’s goal",
-  "journey": "Describe the full journey and state",
+  "synthetic": null,
+  "task": "",
+  "journey": "",
   "host_and_revision": null,
   "pattern_ids": [],
   "classifications": [
@@ -33,5 +33,13 @@
   "owner": null,
   "proposed_action": null,
   "verification_criteria": [],
-  "disposition": "open"
+  "disposition": "open",
+  "unknowns": [
+    "Not yet assessed."
+  ],
+  "untested_areas": [
+    "Not yet assessed."
+  ],
+  "methods": [],
+  "source_revisions": []
 }
