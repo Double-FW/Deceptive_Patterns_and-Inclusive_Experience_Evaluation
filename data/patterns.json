@@ -31,13 +31,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "Unexpected costs or conditions can cause financial loss or an unwanted commitment."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Compare advertised, intermediate and final costs, conditions and payment outcomes across relevant routes and modes; check when each charge became knowable."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Show the total price, recurring charges and material conditions before commitment; explain unavoidable costs as soon as they can be calculated."
     ],
     "requirement_mappings": [
       {
@@ -79,13 +79,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may select an outcome they did not intend or misunderstand the available alternatives."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Compare each visible and accessible label, emphasis and reading order with the actual outcome; ask participants what they expect each choice to do."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Use consequence-based labels and present the meaningful choices and conditions clearly across supported modes."
     ],
     "requirement_mappings": [
       {
@@ -127,13 +127,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may remain enrolled, incur further charges or be unable to withdraw independently."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Trace refusal, cancellation and withdrawal from realistic entry points through confirmation, failure and support; compare necessary safeguards with the acceptance route."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Provide a findable, operable route to decline or cancel, explain any necessary verification and make the confirmed or pending result available to revisit."
     ],
     "requirement_mappings": [
       {
@@ -174,13 +174,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "Extra effort, delays or dependence can make a legitimate choice impractical."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Record steps, elapsed time, retries, handoffs and assistance for each choice, including unfinished attempts; investigate the purpose of any differences."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Remove avoidable steps and provide usable routes for each choice; explain and make proportionate any additional safeguard."
     ],
     "requirement_mappings": [
       {
@@ -221,13 +221,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may disclose unnecessary information or abandon a service they need."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "List required information, account demands, explanations and consequences; verify necessity with the service owner and test any guest or alternative route."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Request only information needed for the task, explain why it is needed and offer a suitable route without registration where feasible."
     ],
     "requirement_mappings": [
       {
@@ -268,13 +268,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "Repeated prompts can disrupt a task, increase effort or pressure someone to accept an unwanted choice."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Record prior choices, prompts, timing, dismissal and the effect on the current task across visits; check whether a renewed request has a documented purpose."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Respect an applicable refusal, reduce non-essential interruptions and explain a genuine reason for any later request."
     ],
     "requirement_mappings": [
       {
@@ -315,13 +315,13 @@
       "(j) cognition"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A misleading or inaccessible deadline can prevent informed comparison or cause an unwanted purchase."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Compare deadline or scarcity statements with authorised records, repeat visits and the outcome after expiry; inspect accessible timing and recovery."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "State the actual deadline or availability and relevant conditions; provide accessible time controls and recovery where applicable."
     ],
     "requirement_mappings": [
       {
@@ -363,13 +363,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "An unwanted charge, subscription or disclosure may occur without a person recognising the selection."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Inspect initial selections, labels, accessible states, changes and the final setting or transaction; check why the default exists."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Make consequential choices explicit and understandable, keep optional additions unselected where appropriate, and allow changes before commitment."
     ],
     "requirement_mappings": [
       {
@@ -411,13 +411,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may lose control over data use or believe a preference was applied when it was not."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "With authorised access, compare presented choices and changes with saved preferences and actual processing; investigate refusal and withdrawal across modes."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Present understandable privacy choices and a usable way to refuse or change them; ensure the service applies the recorded choice."
     ],
     "requirement_mappings": [
       {
@@ -460,13 +460,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may be unable to obtain help or be required to disclose private information repeatedly."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Trace available support channels, information requests, repeat contacts and escalation with an authorised synthetic case; assess necessity and accessibility."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Provide usable support channels and a named escalation route; explain necessary requests and safely reuse permitted information to avoid needless repetition."
     ],
     "requirement_mappings": [
       {
@@ -508,13 +508,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "Repeated explanations and unresolved ownership can delay support and increase effort or disclosure."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Trace an authorised case through each team or supplier, recording ownership, waiting, context transferred and recovery after a failed handoff."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Assign an accountable owner for each handoff, preserve only permitted context and provide a clear route for recovery and escalation."
     ],
     "requirement_mappings": [
       {
@@ -558,13 +558,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "A person may rely on an unsupported recommendation or experience an unauthorised or unwanted outcome."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Compare system claims, recommendations and proposed actions with verifiable capability and outcomes; inspect disclosures, uncertainty, review and human alternatives."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Identify automated assistance, communicate material limitations and uncertainty, and offer review, correction and appropriate human support before consequential actions."
     ],
     "requirement_mappings": [
       {
@@ -608,13 +608,13 @@
       "(k) privacy"
     ],
     "potential_harms": [
-      "Loss of informed choice, access, time, privacy or control; verify the actual effect."
+      "An inaccessible purchasing or policy decision can block access and compound effort across a service or workplace."
     ],
     "investigation_methods": [
-      "Trace the whole journey, inspect the actual state and gather proportionate technical, operational and participant evidence."
+      "Review procurement requirements, supplier evidence, decisions, supported tasks and actual alternatives; trace how an inaccessible choice affects a complete journey."
     ],
     "accessible_alternatives": [
-      "Make relevant information, choices, recovery and support clear, accessible and proportionate."
+      "Include applicable accessibility requirements and evidence in procurement, verify representative tasks and fund a usable interim route with an accountable correction owner."
     ],
     "requirement_mappings": [
       {
