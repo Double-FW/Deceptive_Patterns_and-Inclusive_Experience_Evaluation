@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "finding_id": "DPF-TEMPLATE",
+  "synthetic": true,
+  "task": "Describe the person’s goal",
+  "journey": "Describe the full journey and state",
+  "host_and_revision": null,
+  "pattern_ids": [],
+  "classifications": [
+    "unresolved"
+  ],
+  "classification_rationale": "Not assessed; classify each supported label with reasons.",
+  "evidence_status": "not_assessed",
+  "evidence_references": [],
+  "observations": [],
+  "participant_reports": [],
+  "inferences": [],
+  "alternative_explanations": [],
+  "disconfirming_evidence": [],
+  "observed_mechanism": null,
+  "affected_functional_needs": [],
+  "measures_and_sample_limitations": "Not assessed; include denominator, context, missingness and overlapping groups.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "unknown",
+  "severity_rationale": "Not assessed.",
+  "confidence": "unknown",
+  "legal_review_status": "not_assessed",
+  "owner": null,
+  "proposed_action": null,
+  "verification_criteria": [],
+  "disposition": "open"
+}

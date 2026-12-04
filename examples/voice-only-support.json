@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "finding_id": "DPF-SYN-003",
+  "synthetic": true,
+  "task": "Obtain help without unwanted disclosure",
+  "journey": "Support request, verification and handoff",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-005",
+    "DP-010"
+  ],
+  "classifications": [
+    "exclusionary",
+    "unresolved"
+  ],
+  "classification_rationale": "Fictional support requires voice and asks for diagnostic details; the need for each disclosure has not been established.",
+  "evidence_status": "investigating",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Synthetic observation: only a phone route is listed and the fictional form requests diagnosis."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "Potential effect is a hypothesis and needs real-world verification."
+  ],
+  "alternative_explanations": [
+    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+  ],
+  "disconfirming_evidence": [
+    "Synthetic counter-record: a text relay exists in a draft policy, but access and quality have not been verified."
+  ],
+  "observed_mechanism": "Synthetic observation only; mechanism and intent unverified.",
+  "affected_functional_needs": [
+    "Operation without speech; privacy for accessibility features."
+  ],
+  "measures_and_sample_limitations": "No actual support requests, participants, policy review or data-processing assessment.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Provide a usable non-voice route; review necessity of requested data with an authorised privacy owner.",
+  "verification_criteria": [
+    "Use a synthetic request on the text route; check data minimisation, support ownership and recovery."
+  ],
+  "disposition": "investigating"
+}

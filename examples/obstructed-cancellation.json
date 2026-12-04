@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "finding_id": "DPF-SYN-001",
+  "synthetic": true,
+  "task": "Cancel a subscription",
+  "journey": "Account settings to cancellation and confirmation",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-003",
+    "DP-011"
+  ],
+  "classifications": [
+    "suspected_deceptive",
+    "exclusionary"
+  ],
+  "classification_rationale": "A fictional cancellation route requires a support call after a self-service sign-up; the mechanism is a candidate, not evidence of intent.",
+  "evidence_status": "investigating",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Synthetic observation: cancellation is reachable only by voice after three redirects."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "Potential effect is a hypothesis and needs real-world verification."
+  ],
+  "alternative_explanations": [
+    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+  ],
+  "disconfirming_evidence": [
+    "Synthetic counter-record: policy claims an online cancellation option exists, but availability has not been checked."
+  ],
+  "observed_mechanism": "Synthetic observation only; mechanism and intent unverified.",
+  "affected_functional_needs": [
+    "Voice-free operation; needs selected voluntarily in a real study."
+  ],
+  "measures_and_sample_limitations": "No actual participants; frequency, successful completion and delayed account state are unknown.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Review a usable non-voice cancellation route and investigate whether the published option actually works.",
+  "verification_criteria": [
+    "Verify the cancellation route and final recorded state with keyboard and supported screen readers; check the alternate path and support handoff."
+  ],
+  "disposition": "investigating"
+}

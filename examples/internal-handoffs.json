@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "finding_id": "DPF-SYN-004",
+  "synthetic": true,
+  "task": "Complete a routine internal work request",
+  "journey": "Employee portal, supervisor and support",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-011",
+    "DP-010"
+  ],
+  "classifications": [
+    "exclusionary",
+    "unresolved"
+  ],
+  "classification_rationale": "Fictional repeated transfers may create cumulative burden; the reason and reach remain unknown.",
+  "evidence_status": "investigating",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Synthetic observation: the same fictional adjustment evidence is requested at three handoffs."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "Potential effect is a hypothesis and needs real-world verification."
+  ],
+  "alternative_explanations": [
+    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+  ],
+  "disconfirming_evidence": [
+    "Synthetic counter-record: two requests may have distinct purposes; the retention policy has not been inspected."
+  ],
+  "observed_mechanism": "Synthetic observation only; mechanism and intent unverified.",
+  "affected_functional_needs": [
+    "Manipulation, cognition and chosen communication method where voluntarily disclosed."
+  ],
+  "measures_and_sample_limitations": "No measured elapsed times or employee study; no population or causal inference is possible.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "medium",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "low",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Trace ownership and necessity of each request; consider a consented reusable record with access controls.",
+  "verification_criteria": [
+    "Review a synthetic case end to end, log handoffs and effort, then test the revised route with consenting staff."
+  ],
+  "disposition": "investigating"
+}

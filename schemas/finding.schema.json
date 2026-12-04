@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:double-fw:deceptive-patterns:schema:finding:1.0.0",
+  "title": "Deceptive and exclusionary practice finding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "finding_id",
+    "synthetic",
+    "task",
+    "journey",
+    "host_and_revision",
+    "pattern_ids",
+    "classifications",
+    "classification_rationale",
+    "evidence_status",
+    "evidence_references",
+    "observations",
+    "participant_reports",
+    "inferences",
+    "alternative_explanations",
+    "disconfirming_evidence",
+    "observed_mechanism",
+    "affected_functional_needs",
+    "measures_and_sample_limitations",
+    "requirement_mappings",
+    "severity",
+    "severity_rationale",
+    "confidence",
+    "legal_review_status",
+    "owner",
+    "proposed_action",
+    "verification_criteria",
+    "disposition"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "finding_id": {
+      "type": "string",
+      "pattern": "^DPF-[A-Z0-9-]+$"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "task": {
+      "type": "string"
+    },
+    "journey": {
+      "type": "string"
+    },
+    "host_and_revision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pattern_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^DP-[0-9]{3}$"
+      }
+    },
+    "classifications": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "suspected_deceptive",
+          "deceptive_mechanism_supported",
+          "exclusionary",
+          "accessibility_failure",
+          "usability",
+          "legitimate_safeguard",
+          "unresolved"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "classification_rationale": {
+      "type": "string"
+    },
+    "evidence_status": {
+      "enum": [
+        "not_assessed",
+        "signal",
+        "investigating",
+        "supported",
+        "inconclusive",
+        "disconfirmed"
+      ]
+    },
+    "evidence_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "participant_reports": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inferences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alternative_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disconfirming_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "observed_mechanism": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "affected_functional_needs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "measures_and_sample_limitations": {
+      "type": "string"
+    },
+    "requirement_mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relationship",
+          "source"
+        ],
+        "properties": {
+          "relationship": {
+            "enum": [
+              "direct_requirement",
+              "supporting_evidence",
+              "related_consideration",
+              "no_mapping_established"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "severity_rationale": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "legal_review_status": {
+      "enum": [
+        "not_assessed",
+        "pending",
+        "reviewed_no_conclusion",
+        "conclusion_recorded"
+      ]
+    },
+    "owner": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "proposed_action": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "disposition": {
+      "enum": [
+        "open",
+        "investigating",
+        "remediation_planned",
+        "in_progress",
+        "retest_pending",
+        "closed_verified",
+        "accepted_risk",
+        "not_applicable"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "closed_verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verification_criteria": {
+            "minItems": 1
+          },
+          "evidence_references": {
+            "minItems": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "evidence_status": {
+            "const": "supported"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_references": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "legal_review_status": {
+            "const": "conclusion_recorded"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_references": {
+            "minItems": 1
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}
