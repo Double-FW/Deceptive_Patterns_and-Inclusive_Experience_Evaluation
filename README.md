@@ -38,7 +38,7 @@ A practical draft method for identifying, investigating, preventing and correcti
 | [Remediation and governance](docs/Remediation_and_Governance.md) | Prioritisation, owners, corrective action and retesting |
 | [Finding schema](schemas/finding.schema.json), [pattern schema](schemas/pattern.schema.json) and [templates](templates/README.md) | Structured recording and controlled values |
 | [Synthetic examples](examples/README.md) and [agent prompts](prompts/README.md) | Worked practice, counterexamples and reusable tasks |
-| [Source register](sources/Source_Register.md) and [dependencies](sources/Dependencies_and_Conflicts.md) | Sources read, limitations and unresolved decisions |
+| [Source register](sources/Source_Register.md), [related public guidance](sources/Public_Double_FW_Alignment_and_Routing.md) and [dependencies](sources/Dependencies_and_Conflicts.md) | Sources read, related design and research guidance, limitations and unresolved decisions |
 | [Contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [licence](LICENSE) | Review, maintenance and rights |
 
 ## Authority and evidence

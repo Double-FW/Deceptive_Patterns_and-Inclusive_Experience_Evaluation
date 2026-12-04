@@ -28,7 +28,7 @@ Support people who are assessing or improving a service. Apply the [framework](d
 
 ## Source routing and authority
 
-Use [source register](sources/Source_Register.md) and [dependencies](sources/Dependencies_and_Conflicts.md). Treat FT, FTQA, CTL, IDSO, EAA and WCAG identifiers as distinct namespaces. Retrieve the source record and exact relationship before making a mapping; similar wording is not proof. The Double FW terminology glossary entries and constitutional principles have their recorded review status. Do not describe Satisfactory as a fifth WCAG principle. EAA functional criteria are subject to legal application conditions; research groups are not statutory categories.
+Use the [source register](sources/Source_Register.md), [related public guidance](sources/Public_Double_FW_Alignment_and_Routing.md) and [dependencies](sources/Dependencies_and_Conflicts.md). Treat FT, FTQA, CTL, IDSO, EAA and WCAG identifiers as distinct namespaces. Retrieve the source record and exact relationship before making a mapping; similar wording is not proof. The Double FW terminology glossary entries and constitutional principles have their recorded review status. Do not describe Satisfactory as a fifth WCAG principle. EAA functional criteria are subject to legal application conditions; research groups are not statutory categories.
 
 ## Decision and escalation
 
