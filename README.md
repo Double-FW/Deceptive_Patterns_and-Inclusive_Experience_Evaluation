@@ -15,7 +15,7 @@ status: "draft_for_owner_review"
 
 A practical draft method for identifying, investigating, preventing and correcting deception, pressure, obstruction and exclusion across websites, applications, internal tools, AI interfaces, support channels and connected services. It is for design, accessibility, product, engineering, research, governance and operational teams, and agents assisting them.
 
-**First edition: draft for owner review.** This repository contains guidance and synthetic examples, not a running detector, a completed study, legal advice or evidence of a particular organisation’s conduct. The existing repository's MIT licence is retained; linked third-party sources remain subject to their own terms.
+**Draft for owner review.** This repository contains guidance and synthetic examples, not a running detector, a completed study, legal advice or evidence of a particular organisation’s conduct. The repository uses the MIT licence; linked third-party sources remain subject to their own terms.
 
 ## Start here
 

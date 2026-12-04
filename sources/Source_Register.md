@@ -13,7 +13,7 @@ status: "draft_for_owner_review"
 
 # Source register
 
-These are the sources actually inspected for this first edition on **4 December 2026**. Commit-pinned links identify the inspected snapshots; source documents carry their own version and authority. Double FW repository licences were inspected and state MIT; links and short paraphrases are used, not wholesale copying. Linked third-party material retains its own rights. A shared or copied source is not independent corroboration. This is a targeted source set, not an exhaustive review of every Double FW repository.
+These sources were inspected on **4 December 2026**. Commit-pinned links identify the inspected snapshots; source documents carry their own version and authority. Double FW repository licences were inspected and state MIT; links and short paraphrases are used, not wholesale copying. Linked third-party material retains its own rights. A shared or copied source is not independent corroboration. This is a targeted source set, not an exhaustive review of every Double FW repository.
 
 | ID | Source and inspected location | Version or revision | Contribution and limits |
 |---|---|---|---|
@@ -31,4 +31,4 @@ These are the sources actually inspected for this first edition on **4 December 
 
 ## Source scope
 
-The existing [development brief](../Deceptive_Patterns_Repository_Development_Prompt.md) is retained as context, not executed as independent authority. Repository-specific instructions were read where applicable and do not grant permissions over other sources. The pattern catalogue marks local synthesis explicitly; terminology and sources should be rechecked before substantive updates. No source was assumed to have been independently validated merely because it was linked.
+Repository-specific instructions do not grant permissions over other sources. The pattern catalogue marks local synthesis explicitly; terminology and sources should be rechecked before substantive updates. No source was assumed to have been independently validated merely because it was linked.
