@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "finding_id": "DPF-SYN-008",
+  "synthetic": true,
+  "task": "Activate a cancellation action by keyboard",
+  "journey": "Fictional account settings and cancellation",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-003"
+  ],
+  "classifications": [
+    "accessibility_failure"
+  ],
+  "classification_rationale": "A fictional retest recorded that a keyboard barrier was corrected in a fictional build; no real assessment occurred.",
+  "evidence_status": "supported",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Fictional initial check: cancellation could not be reached by keyboard. Fictional retest: the corrected control was reached and activated."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "In this fictional scenario the specified keyboard barrier was verified as corrected; broader accessibility remains untested."
+  ],
+  "alternative_explanations": [
+    "Other configurations and later service outcomes were not assessed."
+  ],
+  "disconfirming_evidence": [
+    "No conflicting fictional retest observation was recorded."
+  ],
+  "observed_mechanism": "Fictional keyboard access failure against an applicable requirement.",
+  "affected_functional_needs": [
+    "Voice-free operation; needs selected voluntarily in a real study."
+  ],
+  "measures_and_sample_limitations": "No actual participants; frequency, successful completion and delayed account state are unknown.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Keep the fictional regression check with the named configuration.",
+  "verification_criteria": [
+    "Fictional retest confirms keyboard reach and activation in the specified fixture."
+  ],
+  "disposition": "closed_verified",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic initial and retest records; no real execution."
+  ],
+  "source_revisions": []
+}

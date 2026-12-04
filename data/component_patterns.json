@@ -1,0 +1,346 @@
+[
+  {
+    "Risk to investigate": "Hidden or misleading location leaves people unable to return.",
+    "Safer alternative": "Show the current page and linked ancestors in a named breadcrumb navigation.",
+    "Check and expected result": "Navigate upwards by keyboard and screen reader; each destination matches its label.",
+    "name": "Breadcrumbs",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Breadcrumbs.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A sort order or filter conceals relevant options, charges or ranking effects.",
+    "Safer alternative": "Label filters and sorting, disclose material ranking factors, and let people review and change selections.",
+    "Check and expected result": "Apply, clear and compare filters with keyboard and assistive technology; results and state agree.",
+    "name": "Filter and Sort",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Filter%20and%20Sort.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Important support or exit routes are absent or differ by device.",
+    "Safer alternative": "Provide consistent labelled primary routes and visible alternatives at relevant task points.",
+    "Check and expected result": "Find help and exit using keyboard, screen reader and narrow layouts without relying on colour.",
+    "name": "Global Navigation",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Global%20Navigation.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "New results appear without a usable route to them or replace earlier content.",
+    "Safer alternative": "Use a labelled load-more control that retains existing results and preserves a predictable position.",
+    "Check and expected result": "Load another batch, inspect focus and announcements, then reach both previous and new results.",
+    "name": "Load More",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Load%20More.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A large menu opens unexpectedly, obscures choices or cannot be dismissed.",
+    "Safer alternative": "Use a labelled menu with predictable open, navigation and close behaviour; offer a clear destination route.",
+    "Check and expected result": "Open and close using keyboard, touch and screen reader; verify focus and destinations.",
+    "name": "Mega Menu",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Mega%20Menu.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Suggestions or ranking obscure results, change context unexpectedly or fail to communicate updates.",
+    "Safer alternative": "Provide a labelled search field and usable results; identify material sponsored or ranking information.",
+    "Check and expected result": "Search, inspect results and suggestions, and submit without relying on pointer or an announcement alone.",
+    "name": "Search",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Search.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Menu labels disguise destinations or an inaccessible menu blocks an essential route.",
+    "Safer alternative": "Use clear links and predictable controls, with a usable route to each essential destination.",
+    "Check and expected result": "Navigate and dismiss menus with supported inputs; confirm labelled destinations match.",
+    "name": "Site Menus",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Site%20Menus.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Essential conditions are hard to find within collapsed sections.",
+    "Safer alternative": "Keep decision-critical information available at the decision point; use labelled expandable sections for related detail.",
+    "Check and expected result": "Find, expand and read relevant content; verify state and keyboard operation.",
+    "name": "Accordion",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Accordion.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "The whole card acts as an ambiguous action or hides a separate consequence.",
+    "Safer alternative": "Provide a clear heading link and separately named actions with understandable destinations.",
+    "Check and expected result": "Navigate each action and compare its visible label, accessible name and result.",
+    "name": "Cards",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Cards.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Auto-advancing slides hide offers or choices before a person can read them.",
+    "Safer alternative": "Prefer a static list for essential information; otherwise provide user-controlled navigation and a pause where motion occurs.",
+    "Check and expected result": "Read all content without time pressure and use controls without dragging, including at zoom.",
+    "name": "Carousels and Sliders",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Carousels%20and%20Sliders.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Terms or refusal routes are concealed in an unlabelled disclosure.",
+    "Safer alternative": "Show material terms near the choice and use a labelled disclosure only for supplementary detail.",
+    "Check and expected result": "Find the conditions before commitment and operate the disclosure with keyboard and screen reader.",
+    "name": "Disclosure",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Disclosure.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A truncated preview hides material information without a clear way to read it.",
+    "Safer alternative": "Offer a labelled expand control and preserve the reader’s place; show essential conditions before commitment.",
+    "Check and expected result": "Expand and collapse with keyboard and screen reader; confirm the complete text remains readable.",
+    "name": "Expandable Content Previews",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Expandable%20Content%20Previews.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Source, date or duration is omitted or visually separated from the item.",
+    "Safer alternative": "Present meaningful metadata with its item and preserve label-value relationships.",
+    "Check and expected result": "Compare visual and screen-reader order at narrow widths and enlarged text.",
+    "name": "Metadata Strips",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Metadata%20Strips.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Promotional content disguises sponsorship or makes the consequence of an action unclear.",
+    "Safer alternative": "Identify material sponsorship and provide a descriptive heading and action linked to the actual destination.",
+    "Check and expected result": "Inspect the card in visual and screen-reader modes; verify destination and sponsorship information.",
+    "name": "Promotional Cards",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Promotional%20Cards.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Important information is hidden in an unreachable tab or changes without a clear selection.",
+    "Safer alternative": "Use accessible tabs with labelled panels, or use headings and in-page navigation when simpler.",
+    "Check and expected result": "Change and revisit each panel using the documented keyboard model and screen reader.",
+    "name": "Tabs",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Tabs.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Essential instructions or actions appear only on hover or in a tooltip.",
+    "Safer alternative": "Put required instructions and labels in persistent content; use a tooltip only for brief supplementary text.",
+    "Check and expected result": "Complete the task without hover; verify required content and control names remain available.",
+    "name": "Tooltips",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Tooltips.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A drawer obscures the task, traps focus incorrectly or loses work on dismissal.",
+    "Safer alternative": "Use an appropriate modal or non-modal drawer with clear apply, cancel and return behaviour; use a page for a long task.",
+    "Check and expected result": "Open, edit, dismiss and return using keyboard and screen reader; check whether changes persist.",
+    "name": "Drawer",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Drawer.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "An overlay hides essential terms, cannot be dismissed or contains inaccessible interactive content.",
+    "Safer alternative": "Use a labelled information panel or inline content, with predictable open and dismissal behaviour.",
+    "Check and expected result": "Open and close the panel and access all content by keyboard and screen reader.",
+    "name": "Information Panels",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Information%20Panels.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "An unsolicited modal interrupts a task or makes refusal hard to find.",
+    "Safer alternative": "Prefer inline information when interruption is unnecessary; if a decision needs a modal, provide clear choices and focus return.",
+    "Check and expected result": "Test both acceptance and refusal, focus containment, dismissal and return without losing work.",
+    "name": "Modal Dialogs",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Modal%20Dialogs.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A calendar-only input excludes people or prevents a needed date being selected.",
+    "Safer alternative": "Provide labelled date entry and an operable calendar where useful; explain unavailable dates.",
+    "Check and expected result": "Enter a valid date without the calendar and operate the calendar with keyboard and screen reader.",
+    "name": "Calendars and Date Pickers",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Calendars%20and%20Date%20Pickers.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Comparison data loses headers or hides charges and conditions at zoom.",
+    "Safer alternative": "Use a properly structured table with associated headers and a readable alternative where appropriate.",
+    "Check and expected result": "Compare the same values and their headers with a screen reader and at high zoom.",
+    "name": "Data Tables",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Data%20Tables.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Dragging is the only way to make a required change.",
+    "Safer alternative": "Offer an equivalent single-pointer and keyboard operation such as move buttons or a labelled destination.",
+    "Check and expected result": "Reorder or move the same item without dragging and confirm the final position.",
+    "name": "Drag and Drop",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Drag%20and%20Drop.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Stars alone hide the scale, actual score or the difference between display and input.",
+    "Safer alternative": "Show score and scale in text; use labelled controls for editable ratings.",
+    "Check and expected result": "Read and set a rating with keyboard and screen reader; confirm the saved value.",
+    "name": "Rating Stars",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Rating%20Stars.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Playback or access services depend on a control or interaction someone cannot use.",
+    "Safer alternative": "Offer operable playback, captions and applicable media alternatives; retain usable native controls when enhancements fail.",
+    "Check and expected result": "Operate playback and access services with keyboard and screen reader; test failure fallback.",
+    "name": "Video Controls",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Video%20Controls.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A colour-only or disappearing badge conceals a change needed to act.",
+    "Safer alternative": "Use text and a meaningful status or count associated with the relevant item.",
+    "Check and expected result": "Identify the state without colour and confirm meaningful changes remain available.",
+    "name": "Badge",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Badge.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "An automated assistant presents unverified claims as authoritative or blocks human help.",
+    "Safer alternative": "Identify automation and uncertainty, provide an accessible transcript and an alternative support route.",
+    "Check and expected result": "Find human or non-chat support and check claims and handoff information with a reviewer.",
+    "name": "Chatbots",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Chatbots.md",
+    "candidate_pattern_relations": [
+      {
+        "pattern_id": "DP-012",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      }
+    ]
+  },
+  {
+    "Risk to investigate": "Posting rules, moderation status or a way back are hidden or inaccessible.",
+    "Safer alternative": "Provide labelled input, clear rules and status, and a stable route back to the comment.",
+    "Check and expected result": "Submit a test comment, recover from an error and find the result with keyboard and screen reader.",
+    "name": "Comments",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Comments.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Repeated or compulsory feedback requests interrupt service or collect unnecessary sensitive data.",
+    "Safer alternative": "Make feedback optional, respect dismissal and explain purpose and data use; provide an accessible alternative.",
+    "Check and expected result": "Decline and return to the task; verify a dismissal is respected and all questions are operable.",
+    "name": "Customer Surveys and Feedback",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Customer%20Surveys%20and%20Feedback.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A toast disappears before a person can read a decision, error, deadline or undo action.",
+    "Safer alternative": "Keep important feedback and actions in persistent inline content or a notification history; if a low-priority toast is used, retain the same information.",
+    "Check and expected result": "Trigger the toast, let it disappear and locate the same message and action using zoom, keyboard and screen reader.",
+    "name": "Notifications and Status Messages",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Notifications%20and%20Status%20Messages.md",
+    "candidate_pattern_relations": [
+      {
+        "pattern_id": "DP-003",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      }
+    ]
+  },
+  {
+    "Risk to investigate": "Sharing sends information externally without a clear destination or accessible alternative.",
+    "Safer alternative": "Label the destination and consequences; offer a copy-link or other suitable alternative.",
+    "Check and expected result": "Choose and cancel sharing, and copy a link using supported inputs without an unexpected post.",
+    "name": "Share Tools",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Share%20Tools.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Support is available only through an unusable channel or responsibility disappears at a handoff.",
+    "Safer alternative": "Provide usable contact options, explain ownership and preserve context with appropriate privacy safeguards.",
+    "Check and expected result": "Follow an alternative channel through escalation; verify the next owner and recovery when handoff fails.",
+    "name": "Support, Escalation and Handoffs",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Support%2C%20Escalation%20and%20Handoffs.md",
+    "candidate_pattern_relations": [
+      {
+        "pattern_id": "DP-010",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      },
+      {
+        "pattern_id": "DP-011",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      }
+    ]
+  },
+  {
+    "Risk to investigate": "Sign-in, verification or recovery creates an avoidable cognitive or input barrier.",
+    "Safer alternative": "Provide accessible authentication and recovery options, allowing supported assistive methods and any applicable exceptions.",
+    "Check and expected result": "Sign in and recover access with representative supported inputs; record any blocked route.",
+    "name": "Authentication",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Authentication.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Extra charges, optional items or account requirements appear late in checkout.",
+    "Safer alternative": "Show total costs and conditions before commitment, make optional extras deliberate and offer guest checkout where appropriate.",
+    "Check and expected result": "Review, edit and cancel an order with supported inputs; compare shown and final totals.",
+    "name": "Baskets and Checkout",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Baskets%20and%20Checkout.md",
+    "candidate_pattern_relations": [
+      {
+        "pattern_id": "DP-001",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      },
+      {
+        "pattern_id": "DP-008",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      }
+    ]
+  },
+  {
+    "Risk to investigate": "A prominent action disguises its consequence or makes a material alternative hard to find.",
+    "Safer alternative": "Use consequence-based labels, present relevant alternatives and place key information before the decision.",
+    "Check and expected result": "Find and explain each choice with and without a screen reader; confirm the action matches its label.",
+    "name": "Call to Action",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Call%20to%20Action.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Declining or cancelling requires extra steps, repeated pressure or an inaccessible channel.",
+    "Safer alternative": "Provide a findable, operable exit and confirmation; explain necessary safeguards and offer help where needed.",
+    "Check and expected result": "Compare acceptance and cancellation routes, including pending or failed cancellation and recovery.",
+    "name": "Refusal, Cancellation and Exit",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Refusal%2C%20Cancellation%20and%20Exit.md",
+    "candidate_pattern_relations": [
+      {
+        "pattern_id": "DP-003",
+        "relationship": "hypothesis",
+        "rationale": "Possible interaction in the described risk; requires case-specific evidence and owner review."
+      }
+    ]
+  },
+  {
+    "Risk to investigate": "Reminders are imposed, repeated after refusal or cannot be managed.",
+    "Safer alternative": "Make reminders optional, explain timing and channel, and allow a person to change or stop them.",
+    "Check and expected result": "Decline or disable a reminder and confirm the choice persists; test delivery failure.",
+    "name": "Reminders and Saved Actions",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Reminders%20and%20Saved%20Actions.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "A timed session or failed save loses work or makes the person repeat disclosure.",
+    "Safer alternative": "Save and resume where appropriate, explain status and retention, and provide persistent recovery feedback.",
+    "Check and expected result": "Interrupt the task, return and recover the saved state; test failed save and privacy boundaries.",
+    "name": "Saving and Resuming a Task",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Saving%20and%20Resuming%20a%20Task.md",
+    "candidate_pattern_relations": []
+  },
+  {
+    "Risk to investigate": "Changed prices or conditions are hard to perceive before the final commitment.",
+    "Safer alternative": "Present a persistent, understandable comparison and a genuine opportunity to review, accept or cancel.",
+    "Check and expected result": "Change a material detail before confirmation and verify the change, consequence and alternatives across modes.",
+    "name": "Showing What Changed Before Confirmation",
+    "source_url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/7bfb3928c73b1bdae7147d89aeb0a06180ea1350/Showing%20What%20Changed%20Before%20Confirmation.md",
+    "candidate_pattern_relations": []
+  }
+]

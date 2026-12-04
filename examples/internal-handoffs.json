@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "finding_id": "DPF-SYN-004",
   "synthetic": true,
   "task": "Complete a routine internal work request",
@@ -25,10 +25,10 @@
     "None: no participant study was conducted."
   ],
   "inferences": [
-    "Potential effect is a hypothesis and needs real-world verification."
+    "Repeated fictional requests may add work and privacy burden across teams."
   ],
   "alternative_explanations": [
-    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+    "The requests may have distinct documented purposes and retention rules."
   ],
   "disconfirming_evidence": [
     "Synthetic counter-record: two requests may have distinct purposes; the retention policy has not been inspected."
@@ -53,5 +53,15 @@
   "verification_criteria": [
     "Review a synthetic case end to end, log handoffs and effort, then test the revised route with consenting staff."
   ],
-  "disposition": "investigating"
+  "disposition": "investigating",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic record illustration only."
+  ],
+  "source_revisions": []
 }

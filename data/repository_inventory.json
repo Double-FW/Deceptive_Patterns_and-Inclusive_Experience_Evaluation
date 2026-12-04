@@ -1,0 +1,251 @@
+{
+  "review_date": "2026-12-04",
+  "scope": "Point-in-time repository screening; historical snapshots, not current heads.",
+  "repositories": [
+    {
+      "repository": "Double-FW/Accessibile-Accomodation-Checklist",
+      "snapshot_url": "https://github.com/Double-FW/Accessibile-Accomodation-Checklist/tree/8d5640eb9c4e7e5c3d3a66a5c0952d72270305fe",
+      "commit": "8d5640eb9c4e7e5c3d3a66a5c0952d72270305fe"
+    },
+    {
+      "repository": "Double-FW/Accessibility_Demographics",
+      "snapshot_url": "https://github.com/Double-FW/Accessibility_Demographics/tree/983a6d7d47fa58e54c03d63092da9ecc42675896",
+      "commit": "983a6d7d47fa58e54c03d63092da9ecc42675896"
+    },
+    {
+      "repository": "Double-FW/Accessibility_Programme_Runbooks",
+      "snapshot_url": "https://github.com/Double-FW/Accessibility_Programme_Runbooks/tree/5946f2837fe2dfb8b6d4639360a6776257466dc4",
+      "commit": "5946f2837fe2dfb8b6d4639360a6776257466dc4"
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "snapshot_url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/tree/afb911d2e33094491040604fffc83e1de052f39d",
+      "commit": "afb911d2e33094491040604fffc83e1de052f39d"
+    },
+    {
+      "repository": "Double-FW/Accessibility-Champions",
+      "snapshot_url": "https://github.com/Double-FW/Accessibility-Champions/tree/34dd07758f804b9c11d0f624ee5f0ea08c5831c7",
+      "commit": "34dd07758f804b9c11d0f624ee5f0ea08c5831c7"
+    },
+    {
+      "repository": "Double-FW/Accessible_Charts_Graphs_and_Maps",
+      "snapshot_url": "https://github.com/Double-FW/Accessible_Charts_Graphs_and_Maps/tree/16f4d7c77200c129fe0ed81c1f815e283d6ebb1d",
+      "commit": "16f4d7c77200c129fe0ed81c1f815e283d6ebb1d"
+    },
+    {
+      "repository": "Double-FW/Accessible_Digital_and_Printed_Documents",
+      "snapshot_url": "https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/tree/475901a007e6192cb3da7c640dc73667ed432da6",
+      "commit": "475901a007e6192cb3da7c640dc73667ed432da6"
+    },
+    {
+      "repository": "Double-FW/Accessible-Chatbots",
+      "snapshot_url": "https://github.com/Double-FW/Accessible-Chatbots/tree/c3174a7aa43f09446cf6afc4ab815ba29d62e6cc",
+      "commit": "c3174a7aa43f09446cf6afc4ab815ba29d62e6cc"
+    },
+    {
+      "repository": "Double-FW/Accessible-Email-Design",
+      "snapshot_url": "https://github.com/Double-FW/Accessible-Email-Design/tree/d0614c2fb75b98542a6171520ef2e4ab54d5ee9a",
+      "commit": "d0614c2fb75b98542a6171520ef2e4ab54d5ee9a"
+    },
+    {
+      "repository": "Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management",
+      "snapshot_url": "https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/tree/c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495",
+      "commit": "c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495"
+    },
+    {
+      "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+      "snapshot_url": "https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/tree/12b23c2231a9da037e6ec8bfb5798d054c302c31",
+      "commit": "12b23c2231a9da037e6ec8bfb5798d054c302c31"
+    },
+    {
+      "repository": "Double-FW/Accessible-Workspaces-Checklist",
+      "snapshot_url": "https://github.com/Double-FW/Accessible-Workspaces-Checklist/tree/9ad012e9a3ead586b1a3a9dcbd07be1d0fe8b7e5",
+      "commit": "9ad012e9a3ead586b1a3a9dcbd07be1d0fe8b7e5"
+    },
+    {
+      "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+      "snapshot_url": "https://github.com/Double-FW/AI-Accessibility-Maturity-Model/tree/253c6ef9991e35b7c6847d7195379ab8d442b50e",
+      "commit": "253c6ef9991e35b7c6847d7195379ab8d442b50e"
+    },
+    {
+      "repository": "Double-FW/Audio-Descriptions",
+      "snapshot_url": "https://github.com/Double-FW/Audio-Descriptions/tree/e81806ba69b74e1eaa9b58939d8a1d1b52582d07",
+      "commit": "e81806ba69b74e1eaa9b58939d8a1d1b52582d07"
+    },
+    {
+      "repository": "Double-FW/Authentic-Representation-Project",
+      "snapshot_url": "https://github.com/Double-FW/Authentic-Representation-Project/tree/f98b8301a6de09a01f824f910754740a4deaa6db",
+      "commit": "f98b8301a6de09a01f824f910754740a4deaa6db"
+    },
+    {
+      "repository": "Double-FW/Closed-Caption-Subtitles",
+      "snapshot_url": "https://github.com/Double-FW/Closed-Caption-Subtitles/tree/f9c2da645e5cc7618c5abc23cc3e7586b30afe68",
+      "commit": "f9c2da645e5cc7618c5abc23cc3e7586b30afe68"
+    },
+    {
+      "repository": "Double-FW/Cognitive-UX-Design",
+      "snapshot_url": "https://github.com/Double-FW/Cognitive-UX-Design/tree/523df2fe9e47f8dd75d30b7920a9179d57a89bba",
+      "commit": "523df2fe9e47f8dd75d30b7920a9179d57a89bba"
+    },
+    {
+      "repository": "Double-FW/Cosmos-UX-Design",
+      "snapshot_url": "https://github.com/Double-FW/Cosmos-UX-Design/tree/7bfb3928c73b1bdae7147d89aeb0a06180ea1350",
+      "commit": "7bfb3928c73b1bdae7147d89aeb0a06180ea1350"
+    },
+    {
+      "repository": "Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama",
+      "snapshot_url": "https://github.com/Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama/tree/ec14153531959e28cb3c54e7865a5768c2be2dd0",
+      "commit": "ec14153531959e28cb3c54e7865a5768c2be2dd0"
+    },
+    {
+      "repository": "Double-FW/Data_Ethics_and_Disability",
+      "snapshot_url": "https://github.com/Double-FW/Data_Ethics_and_Disability/tree/dabdb081d8fcc80a1939b1c6f3f74e145e09bf75",
+      "commit": "dabdb081d8fcc80a1939b1c6f3f74e145e09bf75"
+    },
+    {
+      "repository": "Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation",
+      "snapshot_url": "https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/tree/212e7cc37472894c3928730cec9671b1d773340d",
+      "commit": "212e7cc37472894c3928730cec9671b1d773340d"
+    },
+    {
+      "repository": "Double-FW/Disabled-Employee-Lifecycle",
+      "snapshot_url": "https://github.com/Double-FW/Disabled-Employee-Lifecycle/tree/2ebf854f834a91aeab785728f0ebea7aafeed001",
+      "commit": "2ebf854f834a91aeab785728f0ebea7aafeed001"
+    },
+    {
+      "repository": "Double-FW/Drama-and-Disability",
+      "snapshot_url": "https://github.com/Double-FW/Drama-and-Disability/tree/f5ffbbd8725ef0c33df53078f057c41772a5c20f",
+      "commit": "f5ffbbd8725ef0c33df53078f057c41772a5c20f"
+    },
+    {
+      "repository": "Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery",
+      "snapshot_url": "https://github.com/Double-FW/EU-AI-Act-accessibility-disability-rights-and-delivery/tree/e34bb50eed42fa0044c01a3e9aeffc68bbe0b939",
+      "commit": "e34bb50eed42fa0044c01a3e9aeffc68bbe0b939"
+    },
+    {
+      "repository": "Double-FW/EU-Web-Accessibility-Directive_EN301549",
+      "snapshot_url": "https://github.com/Double-FW/EU-Web-Accessibility-Directive_EN301549/tree/6cbe9779dd27184de159e514bdf7e93087dd2db4",
+      "commit": "6cbe9779dd27184de159e514bdf7e93087dd2db4"
+    },
+    {
+      "repository": "Double-FW/European-Accessibility-Act-EAA-Compliance-Approach",
+      "snapshot_url": "https://github.com/Double-FW/European-Accessibility-Act-EAA-Compliance-Approach/tree/5a1945a77f45c588596151f9d3ad02caa6aab4c9",
+      "commit": "5a1945a77f45c588596151f9d3ad02caa6aab4c9"
+    },
+    {
+      "repository": "Double-FW/Executive-and-Organisational-Commitments",
+      "snapshot_url": "https://github.com/Double-FW/Executive-and-Organisational-Commitments/tree/39596ca42b1f2efc19141c5aaea1d144b2a334cc",
+      "commit": "39596ca42b1f2efc19141c5aaea1d144b2a334cc"
+    },
+    {
+      "repository": "Double-FW/Fair_Trade_UX_design_system",
+      "snapshot_url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/tree/0cb6e93e00d86020d89544a0a50be64ea94af9ad",
+      "commit": "0cb6e93e00d86020d89544a0a50be64ea94af9ad"
+    },
+    {
+      "repository": "Double-FW/Global_Accessiblity_Regulatory_Requirements",
+      "snapshot_url": "https://github.com/Double-FW/Global_Accessiblity_Regulatory_Requirements/tree/7640d95141010e85d71390eca630c07d8fb3018f",
+      "commit": "7640d95141010e85d71390eca630c07d8fb3018f"
+    },
+    {
+      "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+      "snapshot_url": "https://github.com/Double-FW/Inclusion-and-Accessibility-Policy/tree/45dda545e3f3faca9dcd3eb3ec4189c4da829f6d",
+      "commit": "45dda545e3f3faca9dcd3eb3ec4189c4da829f6d"
+    },
+    {
+      "repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
+      "snapshot_url": "https://github.com/Double-FW/Inclusion-for-Managers-and-HR-Systems/tree/c5f16f46aa76172bc5980bf4256be7a2f5439fb1",
+      "commit": "c5f16f46aa76172bc5980bf4256be7a2f5439fb1"
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/tree/b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "commit": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d"
+    },
+    {
+      "repository": "Double-FW/Inclusive-Corporate-Events",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive-Corporate-Events/tree/433a4e98f52fb9375dbba36e5d9819dfc9b75e4e",
+      "commit": "433a4e98f52fb9375dbba36e5d9819dfc9b75e4e"
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive-Games-Design/tree/1aaa32722dc5f0ca1e3440e14791878f83591313",
+      "commit": "1aaa32722dc5f0ca1e3440e14791878f83591313"
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/tree/41248e013e09c056741b0c1b318d8ddcd3594f36",
+      "commit": "41248e013e09c056741b0c1b318d8ddcd3594f36"
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/tree/07bd3bca39fe66340958778921299b5fced7dc94",
+      "commit": "07bd3bca39fe66340958778921299b5fced7dc94"
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "snapshot_url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/tree/bf53256476ebd69ef3403b45be317f5401466f68",
+      "commit": "bf53256476ebd69ef3403b45be317f5401466f68"
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "snapshot_url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/tree/7c22f4f983466f3c19f2107215dfd86cfef1e8af",
+      "commit": "7c22f4f983466f3c19f2107215dfd86cfef1e8af"
+    },
+    {
+      "repository": "Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-",
+      "snapshot_url": "https://github.com/Double-FW/Mapping-Accessibility-Maturity-to-an-ESG-Model-/tree/341b30cc3f7f5610612e1f69a7ef1e839e2e3fe8",
+      "commit": "341b30cc3f7f5610612e1f69a7ef1e839e2e3fe8"
+    },
+    {
+      "repository": "Double-FW/Phased-Approach-to-integrating-Accessibility-into-QA",
+      "snapshot_url": "https://github.com/Double-FW/Phased-Approach-to-integrating-Accessibility-into-QA/tree/9f37e8bb52f8540ed0c5d8dfe9a501d5c22cfade",
+      "commit": "9f37e8bb52f8540ed0c5d8dfe9a501d5c22cfade"
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "snapshot_url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/tree/c2b47ece368d74dec5188777308d93c4bbd921c4",
+      "commit": "c2b47ece368d74dec5188777308d93c4bbd921c4"
+    },
+    {
+      "repository": "Double-FW/Public_Service_Design_System_Documentation",
+      "snapshot_url": "https://github.com/Double-FW/Public_Service_Design_System_Documentation/tree/b32adb74cf3fe730491e79340777904f28ecb506",
+      "commit": "b32adb74cf3fe730491e79340777904f28ecb506"
+    },
+    {
+      "repository": "Double-FW/QA_Accessibility_Testing",
+      "snapshot_url": "https://github.com/Double-FW/QA_Accessibility_Testing/tree/4c4022c9498927ccd922de2d0c675f1d766568a5",
+      "commit": "4c4022c9498927ccd922de2d0c675f1d766568a5"
+    },
+    {
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "snapshot_url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/tree/875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "commit": "875d2e5bd47db673f5905804e3b5752aeaf65371"
+    },
+    {
+      "repository": "Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems",
+      "snapshot_url": "https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems/tree/161eb300d679e0417dab06d2f335351038220fc1",
+      "commit": "161eb300d679e0417dab06d2f335351038220fc1"
+    },
+    {
+      "repository": "Double-FW/Terminology-and-Principles",
+      "snapshot_url": "https://github.com/Double-FW/Terminology-and-Principles/tree/d5a7dfc1f12858855e5ddd8edd4f89681f76b73b",
+      "commit": "d5a7dfc1f12858855e5ddd8edd4f89681f76b73b"
+    },
+    {
+      "repository": "Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-",
+      "snapshot_url": "https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-/tree/6c412d9962d9dc251925ee8e026e817564740bca",
+      "commit": "6c412d9962d9dc251925ee8e026e817564740bca"
+    },
+    {
+      "repository": "Double-FW/The-Little-Book-of-Accessibility",
+      "snapshot_url": "https://github.com/Double-FW/The-Little-Book-of-Accessibility/tree/927222abcf24bb08c5a4e87f9c00bd74d70bac50",
+      "commit": "927222abcf24bb08c5a4e87f9c00bd74d70bac50"
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "snapshot_url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/tree/42052330c7850683d28684004889214837b42cc4",
+      "commit": "42052330c7850683d28684004889214837b42cc4"
+    }
+  ]
+}

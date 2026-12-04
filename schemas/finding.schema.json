@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:double-fw:deceptive-patterns:schema:finding:1.0.0",
+  "$id": "urn:double-fw:deceptive-patterns:schema:finding:1.1.0",
   "title": "Deceptive and exclusionary practice finding",
   "type": "object",
   "additionalProperties": false,
@@ -32,11 +32,15 @@
     "owner",
     "proposed_action",
     "verification_criteria",
-    "disposition"
+    "disposition",
+    "unknowns",
+    "untested_areas",
+    "methods",
+    "source_revisions"
   ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "finding_id": {
       "type": "string",
@@ -46,10 +50,14 @@
       "type": "boolean"
     },
     "task": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "journey": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "host_and_revision": {
       "type": [
@@ -61,7 +69,22 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^DP-[0-9]{3}$"
+        "pattern": "^DP-[0-9]{3}$",
+        "enum": [
+          "DP-001",
+          "DP-002",
+          "DP-003",
+          "DP-004",
+          "DP-005",
+          "DP-006",
+          "DP-007",
+          "DP-008",
+          "DP-009",
+          "DP-010",
+          "DP-011",
+          "DP-012",
+          "DP-013"
+        ]
       }
     },
     "classifications": {
@@ -77,10 +100,13 @@
           "unresolved"
         ]
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "minItems": 1
     },
     "classification_rationale": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "evidence_status": {
       "enum": [
@@ -95,37 +121,43 @@
     "evidence_references": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "observations": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "participant_reports": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "inferences": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "alternative_explanations": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "disconfirming_evidence": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "observed_mechanism": {
@@ -137,11 +169,14 @@
     "affected_functional_needs": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "measures_and_sample_limitations": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "requirement_mappings": {
       "type": "array",
@@ -178,7 +213,9 @@
       ]
     },
     "severity_rationale": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
     },
     "confidence": {
       "enum": [
@@ -211,7 +248,8 @@
     "verification_criteria": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "disposition": {
@@ -225,6 +263,34 @@
         "accepted_risk",
         "not_applicable"
       ]
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "untested_areas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source_revisions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     }
   },
   "allOf": [
@@ -283,6 +349,43 @@
           "owner": {
             "type": "string",
             "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "classifications": {
+            "contains": {
+              "const": "deceptive_mechanism_supported"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "const": "supported"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disposition": {
+            "const": "closed_verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_status": {
+            "enum": [
+              "supported",
+              "disconfirmed"
+            ]
           }
         }
       }

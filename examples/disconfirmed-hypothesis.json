@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "finding_id": "DPF-SYN-007",
+  "synthetic": true,
+  "task": "Check a reported concealed charge",
+  "journey": "Advertised price and order review",
+  "host_and_revision": "Synthetic fixture; no real host or build",
+  "pattern_ids": [
+    "DP-001"
+  ],
+  "classifications": [
+    "unresolved"
+  ],
+  "classification_rationale": "A fictional repeat check found the suspected charge clearly disclosed; no real investigation occurred.",
+  "evidence_status": "disconfirmed",
+  "evidence_references": [
+    "SYNTHETIC: constructed teaching example; no real evidence"
+  ],
+  "observations": [
+    "Fictional observation: the charge and total were available before commitment on the reviewed routes."
+  ],
+  "participant_reports": [
+    "None: no participant study was conducted."
+  ],
+  "inferences": [
+    "The synthetic concealed-charge hypothesis is disconfirmed within the fictional routes examined."
+  ],
+  "alternative_explanations": [
+    "A different route or later change could still need separate investigation."
+  ],
+  "disconfirming_evidence": [
+    "Fictional screenshots show the total before commitment; no real evidence exists."
+  ],
+  "observed_mechanism": null,
+  "affected_functional_needs": [
+    "Voice-free operation; needs selected voluntarily in a real study."
+  ],
+  "measures_and_sample_limitations": "No actual participants; frequency, successful completion and delayed account state are unknown.",
+  "requirement_mappings": [
+    {
+      "relationship": "no_mapping_established",
+      "source": "Not assessed."
+    }
+  ],
+  "severity": "high",
+  "severity_rationale": "Illustrative triage only; no real incident or decision.",
+  "confidence": "medium",
+  "legal_review_status": "not_assessed",
+  "owner": "Illustrative service owner; no real person assigned",
+  "proposed_action": "Retain the scoped counterevidence and investigate other routes only if warranted.",
+  "verification_criteria": [
+    "Record which fictional routes were inspected and which remain untested."
+  ],
+  "disposition": "investigating",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic record illustration only."
+  ],
+  "source_revisions": []
+}

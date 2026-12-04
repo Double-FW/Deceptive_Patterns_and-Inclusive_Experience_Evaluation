@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "finding_id": "DPF-SYN-005",
   "synthetic": true,
   "task": "Change account payout details",
@@ -24,10 +24,10 @@
     "None: no participant study was conducted."
   ],
   "inferences": [
-    "Potential effect is a hypothesis and needs real-world verification."
+    "The stated protective purpose could justify a verification step if it is proportionate and usable."
   ],
   "alternative_explanations": [
-    "A legitimate operational or security reason may exist; assess proportionality and alternatives."
+    "The non-voice alternative may fail in an untested configuration."
   ],
   "disconfirming_evidence": [
     "Synthetic counter-record: the alternative has not yet been tested on all supported devices."
@@ -52,5 +52,15 @@
   "verification_criteria": [
     "Test all supported verification paths and retain an unresolved status until evidence is available."
   ],
-  "disposition": "investigating"
+  "disposition": "investigating",
+  "unknowns": [
+    "Fictional scenario; real-world facts are unknown."
+  ],
+  "untested_areas": [
+    "No real service or participants tested."
+  ],
+  "methods": [
+    "Synthetic record illustration only."
+  ],
+  "source_revisions": []
 }

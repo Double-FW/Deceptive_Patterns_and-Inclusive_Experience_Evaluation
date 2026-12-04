@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:double-fw:deceptive-patterns:schema:pattern:1.0.0",
+  "$id": "urn:double-fw:deceptive-patterns:schema:pattern:1.1.0",
   "title": "Deceptive practice pattern record",
   "type": "object",
   "additionalProperties": false,
@@ -9,7 +9,6 @@
     "id",
     "title",
     "definition",
-    "mechanism",
     "affected_decisions",
     "scope",
     "source_status",
@@ -26,7 +25,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "id": {
       "type": "string",
@@ -40,15 +39,13 @@
       "type": "string",
       "minLength": 1
     },
-    "mechanism": {
-      "type": "string",
-      "minLength": 1
-    },
     "affected_decisions": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "scope": {
       "type": "string"
@@ -62,56 +59,74 @@
     "sources": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "observable_indicators": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "legitimate_lookalikes": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "disconfirming_evidence": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "accessibility_interactions": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "functional_lenses": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "potential_harms": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "investigation_methods": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "accessible_alternatives": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
     },
     "requirement_mappings": {
       "type": "array",
@@ -136,7 +151,8 @@
             "minLength": 1
           }
         }
-      }
+      },
+      "minItems": 1
     }
   }
 }

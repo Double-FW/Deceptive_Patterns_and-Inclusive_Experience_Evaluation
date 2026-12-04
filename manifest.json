@@ -1,0 +1,355 @@
+{
+  "token_estimate": "UTF-8 bytes divided by four; rough heuristic, not tokenizer measurement.",
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 104
+    },
+    {
+      "path": ".gitignore",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 5
+    },
+    {
+      "path": "AGENTS.md",
+      "purpose": "Agent task routing and safeguards",
+      "authority": "supporting",
+      "when_to_load": "Load at the start of an agent task.",
+      "approximate_tokens": 2072
+    },
+    {
+      "path": "CHANGELOG.md",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 367
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 382
+    },
+    {
+      "path": "LICENSE",
+      "purpose": "Repository licence",
+      "authority": "normative",
+      "when_to_load": "Load when checking repository reuse rights.",
+      "approximate_tokens": 267
+    },
+    {
+      "path": "README.md",
+      "purpose": "Overview and resource index",
+      "authority": "supporting",
+      "when_to_load": "Load when orienting or finding a topic.",
+      "approximate_tokens": 1426
+    },
+    {
+      "path": "data/component_patterns.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 5922
+    },
+    {
+      "path": "data/functional_criteria.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 629
+    },
+    {
+      "path": "data/patterns.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 6465
+    },
+    {
+      "path": "data/repository_inventory.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 3422
+    },
+    {
+      "path": "data/severity_levels.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 291
+    },
+    {
+      "path": "data/source_records.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 1505
+    },
+    {
+      "path": "data/test_protocols.json",
+      "purpose": "Structured source or routing data",
+      "authority": "supporting",
+      "when_to_load": "Load only for the relevant subject; check source and status.",
+      "approximate_tokens": 1256
+    },
+    {
+      "path": "docs/Cosmos_Pattern_Risks_Alternatives_and_Checks.md",
+      "purpose": "Cosmos Pattern Risks Alternatives and Checks",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 5121
+    },
+    {
+      "path": "docs/EAA_Annex_I_Integration_Scope.md",
+      "purpose": "EAA Annex I Integration Scope",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 2579
+    },
+    {
+      "path": "docs/Framework.md",
+      "purpose": "Framework",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 1730
+    },
+    {
+      "path": "docs/Functional_Performance_and_Segmentation.md",
+      "purpose": "Functional Performance and Segmentation",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 1074
+    },
+    {
+      "path": "docs/Pattern_and_Practice_Catalogue.md",
+      "purpose": "Pattern and Practice Catalogue",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 5898
+    },
+    {
+      "path": "docs/Remediation_and_Governance.md",
+      "purpose": "Remediation and Governance",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 863
+    },
+    {
+      "path": "docs/Research_and_Measurement.md",
+      "purpose": "Research and Measurement",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 1286
+    },
+    {
+      "path": "docs/Testing_and_Automation.md",
+      "purpose": "Testing and Automation",
+      "authority": "supporting",
+      "when_to_load": "Load when the task route names this topic.",
+      "approximate_tokens": 1559
+    },
+    {
+      "path": "examples/README.md",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 515
+    },
+    {
+      "path": "examples/closed-verified.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 617
+    },
+    {
+      "path": "examples/disconfirmed-hypothesis.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 577
+    },
+    {
+      "path": "examples/inaccessible-pressure.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 628
+    },
+    {
+      "path": "examples/internal-handoffs.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 621
+    },
+    {
+      "path": "examples/legitimate-safeguard.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 602
+    },
+    {
+      "path": "examples/obstructed-cancellation.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 639
+    },
+    {
+      "path": "examples/supported-mechanism.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 605
+    },
+    {
+      "path": "examples/usability-observation.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 567
+    },
+    {
+      "path": "examples/voice-only-support.json",
+      "purpose": "Fictional worked record",
+      "authority": "example",
+      "when_to_load": "Load when learning the record shape; never treat as evidence.",
+      "approximate_tokens": 627
+    },
+    {
+      "path": "prompts/README.md",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 1060
+    },
+    {
+      "path": "requirements-validation.txt",
+      "purpose": "Repository maintenance or overview",
+      "authority": "supporting",
+      "when_to_load": "Load when relevant to maintenance or the task.",
+      "approximate_tokens": 9
+    },
+    {
+      "path": "schemas/finding.schema.json",
+      "purpose": "Record structure and constraints",
+      "authority": "supporting",
+      "when_to_load": "Load when producing or validating that record type.",
+      "approximate_tokens": 1921
+    },
+    {
+      "path": "schemas/pattern.schema.json",
+      "purpose": "Record structure and constraints",
+      "authority": "supporting",
+      "when_to_load": "Load when producing or validating that record type.",
+      "approximate_tokens": 814
+    },
+    {
+      "path": "scripts/check_structured.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 701
+    },
+    {
+      "path": "scripts/render_catalogue.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 723
+    },
+    {
+      "path": "scripts/render_manifest.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 711
+    },
+    {
+      "path": "scripts/validate.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 1729
+    },
+    {
+      "path": "sources/Dependencies_and_Conflicts.md",
+      "purpose": "Inspected source or provenance",
+      "authority": "provenance",
+      "when_to_load": "Load when checking source authority, revisions or conflicts.",
+      "approximate_tokens": 684
+    },
+    {
+      "path": "sources/Public_Double_FW_Alignment_and_Routing.md",
+      "purpose": "Inspected source or provenance",
+      "authority": "provenance",
+      "when_to_load": "Load when checking source authority, revisions or conflicts.",
+      "approximate_tokens": 2012
+    },
+    {
+      "path": "sources/Source_Register.md",
+      "purpose": "Inspected source or provenance",
+      "authority": "provenance",
+      "when_to_load": "Load when checking source authority, revisions or conflicts.",
+      "approximate_tokens": 1509
+    },
+    {
+      "path": "templates/README.md",
+      "purpose": "Record template and controlled vocabulary",
+      "authority": "supporting",
+      "when_to_load": "Load when creating this record or resolving vocabulary.",
+      "approximate_tokens": 882
+    },
+    {
+      "path": "templates/escalation.md",
+      "purpose": "Record template and controlled vocabulary",
+      "authority": "supporting",
+      "when_to_load": "Load when creating this record or resolving vocabulary.",
+      "approximate_tokens": 279
+    },
+    {
+      "path": "templates/finding.json",
+      "purpose": "Record template and controlled vocabulary",
+      "authority": "supporting",
+      "when_to_load": "Load when creating this record or resolving vocabulary.",
+      "approximate_tokens": 297
+    },
+    {
+      "path": "templates/remediation.md",
+      "purpose": "Record template and controlled vocabulary",
+      "authority": "supporting",
+      "when_to_load": "Load when creating this record or resolving vocabulary.",
+      "approximate_tokens": 280
+    },
+    {
+      "path": "templates/research_brief.md",
+      "purpose": "Record template and controlled vocabulary",
+      "authority": "supporting",
+      "when_to_load": "Load when creating this record or resolving vocabulary.",
+      "approximate_tokens": 357
+    },
+    {
+      "path": "tests/test_schemas.py",
+      "purpose": "Repository verification or generation",
+      "authority": "supporting",
+      "when_to_load": "Load when maintaining or verifying the repository.",
+      "approximate_tokens": 410
+    },
+    {
+      "path": "manifest.json",
+      "purpose": "Generated repository routing manifest",
+      "authority": "supporting",
+      "when_to_load": "Load for file discovery.",
+      "approximate_tokens": null
+    }
+  ]
+}

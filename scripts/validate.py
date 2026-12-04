@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import re
 import sys
+import subprocess
+import yaml
 from urllib.parse import unquote, urlsplit
 
 try:
@@ -77,6 +79,10 @@ for p in [ROOT / 'templates/finding.json', *sorted((ROOT / 'examples').glob('*.j
     row = load(str(p.relative_to(ROOT)))
     if row is None or finding_schema is None:
         continue
+    if p.parent.name == 'templates':
+        if row.get('synthetic', 'missing') is not None:
+            errors.append('finding template must require an explicit synthetic choice')
+        row = dict(row, synthetic=False, task="Template validation", journey="Template validation")
     for error in Draft202012Validator(finding_schema).iter_errors(row):
         errors.append(f'{p.relative_to(ROOT)}: {error.message}')
     finding_ids.append(row.get('finding_id'))
@@ -100,9 +106,15 @@ for p in sorted(ROOT.rglob('*.md')):
         if len(meta) < 3:
             errors.append(f'{rel}: incomplete front matter')
         else:
-            for key in ('title:', 'version:', 'author:', 'date:', 'language:', 'artifact_type:', 'use_case:'):
-                if key not in meta[1]:
-                    errors.append(f'{rel}: missing {key}')
+            try:
+                parsed = yaml.safe_load(meta[1])
+                if not isinstance(parsed, dict):
+                    raise ValueError('front matter must be a mapping')
+                for key in ('title', 'version', 'author', 'date', 'language', 'artifact_type', 'use_case'):
+                    if key not in parsed or parsed[key] in ('', None):
+                        errors.append(f'{rel}: missing or empty {key}')
+            except (yaml.YAMLError, ValueError) as exc:
+                errors.append(f'{rel}: invalid front matter: {exc}')
     _, fence = heading_anchors(text)
     if fence:
         errors.append(f'{rel}: unclosed code fence')
@@ -117,6 +129,19 @@ for p in sorted(ROOT.rglob('*.md')):
             errors.append(f'{rel}: missing link {raw}')
         elif url.fragment and target.suffix == '.md' and unquote(url.fragment) not in heading_anchors(target.read_text(encoding='utf-8'))[0]:
             errors.append(f'{rel}: missing fragment {raw}')
+
+# Keep referenced IDs and generated catalogue in sync with canonical records.
+if finding_schema and set(finding_schema['properties']['pattern_ids']['items']['enum']) != set(pattern_ids):
+    errors.append('Finding schema pattern ID enumeration differs from canonical records')
+render = subprocess.run([sys.executable, str(ROOT / 'scripts/render_catalogue.py'), '--check'], capture_output=True, text=True)
+if render.returncode:
+    errors.append(render.stdout + render.stderr)
+manifest = subprocess.run([sys.executable, str(ROOT / 'scripts/render_manifest.py'), '--check'], capture_output=True, text=True)
+if manifest.returncode:
+    errors.append(manifest.stdout + manifest.stderr)
+checks = subprocess.run([sys.executable, str(ROOT / 'scripts/check_structured.py')], capture_output=True, text=True)
+if checks.returncode:
+    errors.append(checks.stdout + checks.stderr)
 
 if errors:
     print('\n'.join(errors), file=sys.stderr)
