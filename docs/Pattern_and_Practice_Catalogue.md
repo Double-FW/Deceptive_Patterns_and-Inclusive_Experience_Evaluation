@@ -15,6 +15,8 @@ status: "draft_for_owner_review"
 
 These entries are investigation leads. Each mechanism requires contextual evidence; none proves a particular implementation is deceptive, unlawful or intentional. Source-grounded entries point to an institution describing a related mechanism, not an endorsement of every local operational detail. Local synthesis is explicitly provisional. Functional lenses are hypotheses to investigate, not presumed identities. Use the [framework](Framework.md), [research](Research_and_Measurement.md), [tests](Testing_and_Automation.md) and [source register](../sources/Source_Register.md).
 
+For risks, safer alternatives and practical checks for each Cosmos design pattern, including transient toast messages, use the [Cosmos pattern map](Cosmos_Pattern_Risks_Alternatives_and_Checks.md).
+
 ## DP-001: Concealed costs or conditions
 
 **Definition and mechanism:** Material charges or conditions are delayed, obscured or hard to associate with a decision.  
