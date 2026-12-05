@@ -55,3 +55,7 @@ An agent should start with [AGENTS.md](AGENTS.md), the task and host constraints
 ## Agent discovery
 
 Use the [generated manifest](manifest.json) to find files and estimate their size. Start with the task routes in [AGENTS.md](AGENTS.md). Estimates are rough and do not prove a particular model’s token use.
+
+## Agentic experience guidance
+
+For agentic consent, disclosure, recommendations and delegated decisions that may influence a person's choices, use the [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) to consider legibility, governance, interpretation, robustness and satisfactory outcomes. LGIR+S is an editorial draft. Evaluate its relevance and outcomes with people affected by the experience.

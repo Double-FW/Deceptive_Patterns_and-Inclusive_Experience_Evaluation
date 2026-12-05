@@ -63,3 +63,7 @@ Do not infer disability, diagnosis, capacity, vulnerability, consent or eligibil
 ## Maintenance
 
 When a pattern, criterion, source or schema changes, review the [source register](sources/Source_Register.md), catalogue records, schemas, examples and prompts together. Run `python scripts/validate.py` and disclose unavailable checks. A validation pass checks structure, not ethical practice, legal applicability or accessibility of a service.
+
+## Agentic experience
+
+For agentic consent, disclosure, recommendations and delegated decisions that may influence a person's choices, consult the [LGIR+S specification](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) and relevant Understanding pages. When assessing agentic behaviour, examine consent, generated recommendations, misleading claims and pressure. Apply this repository's evidence rules and retain unknown or not-tested states. Treat its candidate criteria as draft guidance and distinguish proposed measures from observed results.
