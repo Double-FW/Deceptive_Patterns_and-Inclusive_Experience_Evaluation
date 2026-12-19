@@ -13,7 +13,7 @@ status: "draft_for_owner_review"
 
 # Related public Double FW guidance
 
-Use this map after identifying the person's task and the potential mechanism. Follow the linked guidance for the relevant design, platform or research method, then return to this repository to record the whole journey and evidence. These are relationships for investigation, not automatic equivalence, independent corroboration, legal conclusions or proof that a product was tested. The links pin the snapshots read on 4 December 2026; check the latest source and status before adopting it.
+Use this map after identifying the person's task and the potential mechanism. Follow the linked guidance for the relevant design, platform or research method, then return to this repository to record the whole journey and evidence. These are relationships for investigation, not automatic equivalence, independent corroboration, legal conclusions or proof that a product was tested. The links pin the snapshots read on 4 December 2026; check the latest source and status before adopting it. For current general design discovery, review [Design Thinking: ethical interaction](https://github.com/Double-FW/Design_Thinking/blob/main/design-disciplines/ethical-interaction/choice-integrity-and-agency.md), draft for review; the inspected snapshots below remain provenance.
 
 | Task or context | Related guidance | Evaluation connection | How to use it |
 |---|---|---|---|
