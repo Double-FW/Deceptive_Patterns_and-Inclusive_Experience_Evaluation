@@ -32,7 +32,7 @@ Apply multiple labels only with separate rationale and evidence. Record **catego
 
 ## Related organisational outcomes
 
-The following are candidate [Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md) identifiers. Retrieve the complete source record and select applicability for the actual task. They are Double FW organisational outcomes, not EAA clauses or WCAG criteria.
+The following are candidate [Inclusive Digital Service Outcome Dataset](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/Inclusive_Digital_Service_Outcome_Dataset.md) identifiers. Retrieve the complete source record and select applicability for the actual task. They are Double FW organisational outcomes, not EAA clauses or WCAG criteria. For consolidated design guidance, review [Design Thinking: service outcomes (IDSO)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md), draft for review; the pinned source remains the evidence reference and canonical IDSO v1.0 record.
 
 | Question | Source outcomes to consider |
 |---|---|
