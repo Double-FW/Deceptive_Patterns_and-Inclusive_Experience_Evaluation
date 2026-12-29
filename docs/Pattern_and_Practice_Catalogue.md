@@ -17,6 +17,27 @@ These entries are investigation leads. A match does not establish deception, int
 
 For risks, safer alternatives and checks for each Cosmos design pattern, including transient toasts, use the [Cosmos pattern map](Cosmos_Pattern_Risks_Alternatives_and_Checks.md). This catalogue is generated from [pattern records](../data/patterns.json); edit those records and run `python scripts/render_catalogue.py`.
 
+## Find a mechanism
+
+**13 draft mechanisms.** Select a lead by the decision or task and retrieve its detailed entry before evaluating. Source status is not a finding or approval. The table is navigation only, not independent corroboration. For the distinct test methods use [test protocols](Testing_and_Automation.md#test-protocols); the [Cosmos component map](Cosmos_Pattern_Risks_Alternatives_and_Checks.md) provides related design considerations.
+
+| Pattern ID and name | Affected decision or task | Source status |
+| --- | --- | --- |
+| [DP-001: Concealed costs or conditions](#dp-001-concealed-costs-or-conditions) | purchase, subscription or renewal | source_grounded_mechanism |
+| [DP-002: Misleading hierarchy or wording](#dp-002-misleading-hierarchy-or-wording) | consent, purchase or account settings | source_grounded_mechanism |
+| [DP-003: Obstructed refusal or cancellation](#dp-003-obstructed-refusal-or-cancellation) | refusal, withdrawal or subscription exit | source_grounded_mechanism |
+| [DP-004: Unequal effort between choices](#dp-004-unequal-effort-between-choices) | accept versus decline, change or close | provisional_local_synthesis |
+| [DP-005: Forced disclosure or registration](#dp-005-forced-disclosure-or-registration) | checkout, complaint or support | source_grounded_mechanism |
+| [DP-006: Repeated pressure or interruption](#dp-006-repeated-pressure-or-interruption) | consent, offers or retention | provisional_local_synthesis |
+| [DP-007: False or unsupported urgency](#dp-007-false-or-unsupported-urgency) | offer or commitment | source_grounded_mechanism |
+| [DP-008: Unwanted or misleading defaults](#dp-008-unwanted-or-misleading-defaults) | subscriptions, add-ons or data sharing | source_grounded_mechanism |
+| [DP-009: Interference with consent or control](#dp-009-interference-with-consent-or-control) | collection, sharing or preference changes | source_grounded_mechanism |
+| [DP-010: Restricted support or repeated evidence demands](#dp-010-restricted-support-or-repeated-evidence-demands) | assistance, complaint or identity verification | provisional_local_synthesis |
+| [DP-011: Responsibility lost across handoffs](#dp-011-responsibility-lost-across-handoffs) | complaints, payment, provider return or internal work | provisional_local_synthesis |
+| [DP-012: AI choice framing or unverified authority](#dp-012-ai-choice-framing-or-unverified-authority) | recommendation, agent action or escalation | provisional_local_synthesis |
+| [DP-013: Procurement or policy creates an inaccessible route](#dp-013-procurement-or-policy-creates-an-inaccessible-route) | supplier selection, support access or workplace tools | provisional_local_synthesis |
+
+
 ## DP-001: Concealed costs or conditions
 
 **Definition:** Material charges or conditions are delayed, obscured or hard to associate with a decision.

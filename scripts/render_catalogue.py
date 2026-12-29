@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render the catalogue from data/patterns.json; --check detects drift."""
-import argparse,json
+import argparse,json,re
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
 HEADER='''---
@@ -24,6 +24,14 @@ For risks, safer alternatives and checks for each Cosmos design pattern, includi
 '''
 def render(rows):
  out=HEADER
+ ids=[p['id'] for p in rows]
+ if len(set(ids))!=len(ids):raise ValueError('Duplicate pattern ID')
+ out+="\n## Find a mechanism\n\n"+f"**{len(rows)} draft mechanisms.** Select a lead by the decision or task and retrieve its detailed entry before evaluating. Source status is not a finding or approval. The table is navigation only, not independent corroboration. For the distinct test methods use [test protocols](Testing_and_Automation.md#test-protocols); the [Cosmos component map](Cosmos_Pattern_Risks_Alternatives_and_Checks.md) provides related design considerations.\n\n| Pattern ID and name | Affected decision or task | Source status |\n| --- | --- | --- |\n"
+ for p in rows:
+  heading=f"{p['id']}: {p['title']}"
+  anchor=re.sub(r'[^\w\- ]','',heading.lower()).replace(' ','-')
+  out+=f"| [{heading}](#{anchor}) | {'; '.join(p['affected_decisions'])} | {p['source_status']} |\n"
+ out+="\n"
  fields=[('Observable indicators','observable_indicators'),('Legitimate lookalike','legitimate_lookalikes'),('Evidence that weakens the hypothesis','disconfirming_evidence'),('Accessibility interaction','accessibility_interactions'),('Functional lenses to investigate','functional_lenses'),('Possible harm','potential_harms'),('Investigation','investigation_methods'),('Accessible alternative','accessible_alternatives')]
  for p in rows:
   sources=', '.join(f'[{s}](../sources/Source_Register.md)' for s in p['sources'])

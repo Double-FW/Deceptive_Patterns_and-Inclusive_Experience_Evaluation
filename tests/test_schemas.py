@@ -11,6 +11,14 @@ class SchemaChecks(unittest.TestCase):
   for case in cases:
    with self.subTest(case=case):
     d=copy.deepcopy(self.t);d.update(case);self.assertFalse(self.s.is_valid(d))
+ def test_generated_index_inventory(self):
+  import importlib.util
+  spec=importlib.util.spec_from_file_location("catalogue",R/"scripts/render_catalogue.py")
+  mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+  rows=load('data/patterns.json');generated=mod.render(rows)
+  self.assertEqual(generated,(R/'docs/Pattern_and_Practice_Catalogue.md').read_text())
+  for row in rows:self.assertEqual(generated.count('| ['+row['id']+': '),1)
+  with self.assertRaisesRegex(ValueError,'Duplicate pattern ID'):mod.render(rows+[rows[0]])
  def test_empty_pattern_arrays_fail(self):
   p=load('data/patterns.json')[0]
   for k,v in list(p.items()):
