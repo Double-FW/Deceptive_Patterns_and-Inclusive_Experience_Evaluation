@@ -31,7 +31,7 @@ A practical draft method for identifying, investigating, preventing and correcti
 |---|---|
 | [Agent instructions](AGENTS.md) | Agent workflow, boundaries, escalation and evidence |
 | [Framework](docs/Framework.md) | Definitions, decision rules and evaluation process |
-| [Catalogue](docs/Pattern_and_Practice_Catalogue.md), [pattern records](data/patterns.json) and [Cosmos pattern map](docs/Cosmos_Pattern_Risks_Alternatives_and_Checks.md) | Mechanisms, safer alternatives and component checks |
+| [Catalogue](docs/Pattern_and_Practice_Catalogue.md) and [mechanism index](docs/Pattern_and_Practice_Catalogue.md#find-a-mechanism), [pattern records](data/patterns.json) and [Cosmos pattern map](docs/Cosmos_Pattern_Risks_Alternatives_and_Checks.md) | Mechanisms, safer alternatives and component checks |
 | [Functional criteria and segmentation](docs/Functional_Performance_and_Segmentation.md) | EAA criteria and separate voluntary research lenses |
 | [EAA integration scope](docs/EAA_Annex_I_Integration_Scope.md) | Questions for MCP, RAG and prompt deployments; legal applicability remains a decision |
 | [Research and measurement](docs/Research_and_Measurement.md) | Sampling, measures, questions, privacy and analysis |

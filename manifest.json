@@ -27,7 +27,7 @@
       "purpose": "Agent task routing and safeguards",
       "authority": "supporting",
       "when_to_load": "Load at the start of an agent task.",
-      "approximate_tokens": 2072
+      "approximate_tokens": 2247
     },
     {
       "path": "CHANGELOG.md",
@@ -55,7 +55,7 @@
       "purpose": "Overview and resource index",
       "authority": "supporting",
       "when_to_load": "Load when orienting or finding a topic.",
-      "approximate_tokens": 1426
+      "approximate_tokens": 1724
     },
     {
       "path": "data/component_patterns.json",
@@ -125,7 +125,7 @@
       "purpose": "Framework",
       "authority": "supporting",
       "when_to_load": "Load when the task route names this topic.",
-      "approximate_tokens": 1730
+      "approximate_tokens": 1805
     },
     {
       "path": "docs/Functional_Performance_and_Segmentation.md",
@@ -139,7 +139,7 @@
       "purpose": "Pattern and Practice Catalogue",
       "authority": "supporting",
       "when_to_load": "Load when the task route names this topic.",
-      "approximate_tokens": 5898
+      "approximate_tokens": 6572
     },
     {
       "path": "docs/Remediation_and_Governance.md",
@@ -293,7 +293,7 @@
       "purpose": "Repository verification or generation",
       "authority": "supporting",
       "when_to_load": "Load when maintaining or verifying the repository.",
-      "approximate_tokens": 723
+      "approximate_tokens": 948
     },
     {
       "path": "scripts/render_manifest.py",
@@ -328,7 +328,7 @@
       "purpose": "Inspected source or provenance",
       "authority": "provenance",
       "when_to_load": "Load when checking source authority, revisions or conflicts.",
-      "approximate_tokens": 2012
+      "approximate_tokens": 2081
     },
     {
       "path": "sources/Source_Register.md",
@@ -377,7 +377,7 @@
       "purpose": "Repository verification or generation",
       "authority": "supporting",
       "when_to_load": "Load when maintaining or verifying the repository.",
-      "approximate_tokens": 410
+      "approximate_tokens": 547
     },
     {
       "path": "tests/test_sync_huggingface.py",
